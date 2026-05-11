@@ -9,6 +9,7 @@
   "lineFilters": {
     "excludePathGlobs": [
       "**/.engram/**",
+      "**/*.md",
       "**/*.json",
       "**/*.txt",
       "**/graph.json",
