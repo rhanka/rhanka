@@ -1,5 +1,7 @@
+import { createWriteStream } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { once } from 'node:events';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { normalizeConfig } from '../src/config.mjs';
 import { aggregateStats } from '../src/aggregate-stats.mjs';
@@ -24,7 +26,7 @@ const statsPath = path.join(generatedDir, 'stats.json');
 const weeklyCommitsPath = path.join(generatedDir, 'weekly-commits.svg');
 const weeklyLinesPath = path.join(generatedDir, 'weekly-lines.svg');
 const cacheDir = path.join(rootDir, '.cache', 'github-profile-stats');
-const commitDetailsCachePath = path.join(cacheDir, 'commit-details-cache.json');
+const defaultCommitDetailsCachePath = path.join(cacheDir, 'commit-details-cache.json');
 const cacheSchemaVersion = 1;
 const defaultHydrationLimitPerRun = 800;
 const requiredCoverageRepos = [
@@ -71,28 +73,106 @@ function buildCommitCacheKey(repo, sha) {
   return `${repo}#${sha}`;
 }
 
-function sanitizeCommitDetail(detail, fetchedAt = new Date().toISOString()) {
+const maxCommitMessageLength = 200;
+
+function slimIdentity(identity) {
+  if (!identity || typeof identity !== 'object') {
+    return identity ?? null;
+  }
+
+  return { login: identity.login };
+}
+
+function slimCommitAuthor(author) {
+  if (!author || typeof author !== 'object') {
+    return author ?? null;
+  }
+
+  return {
+    name: author.name,
+    email: author.email,
+    date: author.date
+  };
+}
+
+function slimCommitMessage(message) {
+  if (typeof message !== 'string') {
+    return message;
+  }
+
+  const firstLine = message.split('\n', 1)[0];
+  return firstLine.length > maxCommitMessageLength
+    ? `${firstLine.slice(0, maxCommitMessageLength)}…`
+    : firstLine;
+}
+
+function slimCommitFile(file) {
+  if (!file || typeof file !== 'object') {
+    return file;
+  }
+
+  return {
+    filename: file.filename,
+    status: file.status,
+    additions: file.additions,
+    deletions: file.deletions,
+    changes: file.changes
+  };
+}
+
+// Keeps only the fields the stats code reads (identity matching, merge
+// detection, line totals, path filtering). Drops the bulky payload parts
+// (files[].patch, urls, full commit message) that made the cache exceed
+// V8's max string length on JSON.stringify.
+export function sanitizeCommitDetail(detail, fetchedAt = new Date().toISOString()) {
   if (!detail || typeof detail !== 'object') {
     return null;
   }
 
+  const commit = detail.commit && typeof detail.commit === 'object' ? detail.commit : {};
+
   return {
     sha: detail.sha,
-    parents: detail.parents,
-    commit: detail.commit,
+    parents: Array.isArray(detail.parents)
+      ? detail.parents.map((parent) => ({ sha: parent?.sha }))
+      : detail.parents,
+    author: slimIdentity(detail.author),
+    committer: slimIdentity(detail.committer),
+    commit: {
+      author: slimCommitAuthor(commit.author),
+      committer: slimCommitAuthor(commit.committer),
+      message: slimCommitMessage(commit.message),
+      parents: Array.isArray(commit.parents)
+        ? commit.parents.map((parent) => ({ sha: parent?.sha }))
+        : commit.parents
+    },
     stats: detail.stats,
-    files: detail.files,
+    files: Array.isArray(detail.files) ? detail.files.map(slimCommitFile) : detail.files,
     fetchedAt
   };
 }
 
-async function loadCommitDetailsCache() {
+function resolveCommitDetailsCachePath(cachePath) {
+  return cachePath ?? process.env.PROFILE_STATS_CACHE_PATH ?? defaultCommitDetailsCachePath;
+}
+
+export async function loadCommitDetailsCache(cachePath) {
+  const resolvedPath = resolveCommitDetailsCachePath(cachePath);
+
   try {
-    const raw = await readFile(commitDetailsCachePath, 'utf8');
+    const raw = await readFile(resolvedPath, 'utf8');
     const parsed = JSON.parse(raw);
 
     if (parsed && parsed.schemaVersion === cacheSchemaVersion && parsed.entries) {
-      return parsed;
+      const entries = {};
+      for (const [key, detail] of Object.entries(parsed.entries)) {
+        const slimmed = sanitizeCommitDetail(detail, detail?.fetchedAt);
+        if (slimmed) {
+          entries[key] = slimmed;
+        }
+      }
+
+      return { ...parsed, entries };
     }
 
     return createCommitCacheEnvelope();
@@ -105,9 +185,30 @@ async function loadCommitDetailsCache() {
   }
 }
 
-async function saveCommitDetailsCache(cache) {
-  await mkdir(cacheDir, { recursive: true });
-  await writeFile(commitDetailsCachePath, `${JSON.stringify({ ...cache, updatedAt: new Date().toISOString() }, null, 2)}\n`);
+export async function saveCommitDetailsCache(cache, cachePath) {
+  const resolvedPath = resolveCommitDetailsCachePath(cachePath);
+  await mkdir(path.dirname(resolvedPath), { recursive: true });
+
+  const envelope = { ...cache, updatedAt: new Date().toISOString() };
+  const stream = createWriteStream(resolvedPath, { encoding: 'utf8' });
+  stream.write('{"schemaVersion":' + JSON.stringify(envelope.schemaVersion)
+    + ',"updatedAt":' + JSON.stringify(envelope.updatedAt)
+    + ',"entries":{');
+
+  let first = true;
+  for (const [key, detail] of Object.entries(envelope.entries ?? {})) {
+    if (!first) {
+      stream.write(',');
+    }
+    first = false;
+    stream.write(JSON.stringify(key));
+    stream.write(':');
+    stream.write(JSON.stringify(detail));
+  }
+
+  stream.write('}}\n');
+  stream.end();
+  await once(stream, 'finish');
 }
 
 export async function mapWithConcurrency(limit, items, worker) {
