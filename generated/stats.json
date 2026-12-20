@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:13:59.746Z",
+  "generatedAt": "2026-12-20T20:53:28.141Z",
   "window": {
     "start": "2025-12-28T00:00:00.000Z",
     "end": "2026-12-26T23:59:59.999Z",
@@ -243,11 +243,11 @@
     },
     {
       "weekStart": "2026-10-25T00:00:00.000Z",
-      "count": 356
+      "count": 438
     },
     {
       "weekStart": "2026-11-01T00:00:00.000Z",
-      "count": 616
+      "count": 2454
     },
     {
       "weekStart": "2026-11-08T00:00:00.000Z",
@@ -271,11 +271,11 @@
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
-      "count": 2622
+      "count": 2675
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "count": 134
+      "count": 210
     }
   ],
   "weeklyLines": [
@@ -539,15 +539,15 @@
     },
     {
       "weekStart": "2026-10-25T00:00:00.000Z",
-      "additions": 70478,
-      "deletions": 581,
-      "net": 69897
+      "additions": 76382,
+      "deletions": 724,
+      "net": 75658
     },
     {
       "weekStart": "2026-11-01T00:00:00.000Z",
-      "additions": 77147,
-      "deletions": 6257,
-      "net": 70890
+      "additions": 173396,
+      "deletions": 25932,
+      "net": 147464
     },
     {
       "weekStart": "2026-11-08T00:00:00.000Z",
@@ -581,15 +581,15 @@
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
-      "additions": 244630,
-      "deletions": 25840,
-      "net": 218790
+      "additions": 267300,
+      "deletions": 26091,
+      "net": 241209
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 6785,
-      "deletions": 136,
-      "net": 6649
+      "additions": 21868,
+      "deletions": 436,
+      "net": 21432
     }
   ],
   "weeklyLinesRaw": [
@@ -853,15 +853,15 @@
     },
     {
       "weekStart": "2026-10-25T00:00:00.000Z",
-      "additions": 86108,
-      "deletions": 728,
-      "net": 85380
+      "additions": 94084,
+      "deletions": 1719,
+      "net": 92365
     },
     {
       "weekStart": "2026-11-01T00:00:00.000Z",
-      "additions": 228936,
-      "deletions": 11092,
-      "net": 217844
+      "additions": 1086860,
+      "deletions": 42724,
+      "net": 1044136
     },
     {
       "weekStart": "2026-11-08T00:00:00.000Z",
@@ -895,15 +895,15 @@
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
-      "additions": 356058,
-      "deletions": 38914,
-      "net": 317144
+      "additions": 386380,
+      "deletions": 39369,
+      "net": 347011
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 7279,
-      "deletions": 326,
-      "net": 6953
+      "additions": 22783,
+      "deletions": 704,
+      "net": 22079
     }
   ],
   "topReposLast5Weeks": [
@@ -916,26 +916,26 @@
     },
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-20T16:47:12Z",
-      "commits5w": 3139,
-      "lines5w": 289770
+      "lastActivityAt": "2026-12-20T19:52:09Z",
+      "commits5w": 3224,
+      "lines5w": 313327
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2026-12-20T15:20:05Z",
-      "commits5w": 911,
+      "lastActivityAt": "2026-12-20T18:12:18Z",
+      "commits5w": 914,
       "lines5w": 0
     },
     {
       "repo": "rhanka/bash",
-      "lastActivityAt": "2026-12-20T15:32:24Z",
-      "commits5w": 839,
+      "lastActivityAt": "2026-12-20T20:36:10Z",
+      "commits5w": 851,
       "lines5w": 0
     },
     {
       "repo": "rhanka/radar-immobilier",
-      "lastActivityAt": "2026-12-19T19:34:30Z",
-      "commits5w": 93,
+      "lastActivityAt": "2026-12-20T19:34:36Z",
+      "commits5w": 94,
       "lines5w": 0
     }
   ],
@@ -949,26 +949,26 @@
     },
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-20T16:47:12Z",
-      "commits5w": 3139,
-      "lines5w": 289770
+      "lastActivityAt": "2026-12-20T19:52:09Z",
+      "commits5w": 3224,
+      "lines5w": 313327
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2026-12-20T15:20:05Z",
-      "commits5w": 911,
+      "lastActivityAt": "2026-12-20T18:12:18Z",
+      "commits5w": 914,
       "lines5w": 0
     },
     {
       "repo": "rhanka/bash",
-      "lastActivityAt": "2026-12-20T15:32:24Z",
-      "commits5w": 839,
+      "lastActivityAt": "2026-12-20T20:36:10Z",
+      "commits5w": 851,
       "lines5w": 0
     },
     {
       "repo": "rhanka/radar-immobilier",
-      "lastActivityAt": "2026-12-19T19:34:30Z",
-      "commits5w": 93,
+      "lastActivityAt": "2026-12-20T19:34:36Z",
+      "commits5w": 94,
       "lines5w": 0
     }
   ]
