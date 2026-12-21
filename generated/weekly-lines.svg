@@ -247,17 +247,17 @@
 <rect x="610" y="116" width="7" height="1" rx="2" fill="#cf222e">
 <title>2026-10-18: +17538 / -351 lines</title>
 </rect>
-<rect x="623" y="106" width="7" height="10" rx="2" fill="#1a7f37">
-<title>2026-10-25: +76382 / -724 lines</title>
+<rect x="623" y="95" width="7" height="21" rx="2" fill="#1a7f37">
+<title>2026-10-25: +160726 / -32394 lines</title>
 </rect>
-<rect x="623" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-10-25: +76382 / -724 lines</title>
+<rect x="623" y="116" width="7" height="5" rx="2" fill="#cf222e">
+<title>2026-10-25: +160726 / -32394 lines</title>
 </rect>
 <rect x="636" y="93" width="7" height="23" rx="2" fill="#1a7f37">
-<title>2026-11-01: +173396 / -25932 lines</title>
+<title>2026-11-01: +173536 / -25933 lines</title>
 </rect>
 <rect x="636" y="116" width="7" height="4" rx="2" fill="#cf222e">
-<title>2026-11-01: +173396 / -25932 lines</title>
+<title>2026-11-01: +173536 / -25933 lines</title>
 </rect>
 <rect x="649" y="94" width="7" height="22" rx="2" fill="#1a7f37">
 <title>2026-11-08: +168718 / -72952 lines</title>
@@ -290,16 +290,16 @@
 <title>2026-12-06: +138415 / -22255 lines</title>
 </rect>
 <rect x="714" y="80" width="7" height="36" rx="2" fill="#1a7f37">
-<title>2026-12-13: +267300 / -26091 lines</title>
+<title>2026-12-13: +269749 / -26181 lines</title>
 </rect>
 <rect x="714" y="116" width="7" height="4" rx="2" fill="#cf222e">
-<title>2026-12-13: +267300 / -26091 lines</title>
+<title>2026-12-13: +269749 / -26181 lines</title>
 </rect>
 <rect x="727" y="113" width="7" height="3" rx="2" fill="#1a7f37">
-<title>2026-12-20: +21868 / -436 lines</title>
+<title>2026-12-20: +26118 / -887 lines</title>
 </rect>
 <rect x="727" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-12-20: +21868 / -436 lines</title>
+<title>2026-12-20: +26118 / -887 lines</title>
 </rect>
 <text x="67.5" y="214" fill="#57606a" font-size="10" text-anchor="middle">Dec</text>
 <text x="80.5" y="214" fill="#57606a" font-size="10" text-anchor="middle">Jan</text>
