@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:12:44.825Z",
+  "generatedAt": "2026-12-22T23:30:01.161Z",
   "window": {
     "start": "2025-12-28T00:00:00.000Z",
     "end": "2026-12-26T23:59:59.999Z",
@@ -267,7 +267,7 @@
     },
     {
       "weekStart": "2026-12-06T00:00:00.000Z",
-      "count": 2178
+      "count": 3908
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "count": 2759
+      "count": 3171
     }
   ],
   "weeklyLines": [
@@ -575,9 +575,9 @@
     },
     {
       "weekStart": "2026-12-06T00:00:00.000Z",
-      "additions": 181554,
-      "deletions": 41320,
-      "net": 140234
+      "additions": 271355,
+      "deletions": 65584,
+      "net": 205771
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 409065,
-      "deletions": 64628,
-      "net": 344437
+      "additions": 498513,
+      "deletions": 77136,
+      "net": 421377
     }
   ],
   "weeklyLinesRaw": [
@@ -889,9 +889,9 @@
     },
     {
       "weekStart": "2026-12-06T00:00:00.000Z",
-      "additions": 335772,
-      "deletions": 107431,
-      "net": 228341
+      "additions": 514220,
+      "deletions": 157579,
+      "net": 356641
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
@@ -901,73 +901,73 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 523525,
-      "deletions": 91183,
-      "net": 432342
+      "additions": 616970,
+      "deletions": 104495,
+      "net": 512475
     }
   ],
   "topReposLast5Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-22T15:15:46Z",
-      "commits5w": 4401,
-      "lines5w": 533380
+      "lastActivityAt": "2026-12-22T21:06:54Z",
+      "commits5w": 4438,
+      "lines5w": 537331
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-22T02:55:03Z",
-      "commits5w": 1628,
-      "lines5w": 357350
-    },
-    {
-      "repo": "rhanka/engram",
-      "lastActivityAt": "2026-12-21T19:50:40Z",
-      "commits5w": 208,
-      "lines5w": 167311
+      "lastActivityAt": "2026-12-22T22:00:52Z",
+      "commits5w": 1630,
+      "lines5w": 357366
     },
     {
       "repo": "rhanka/bash",
       "lastActivityAt": "2026-12-22T09:50:53Z",
-      "commits5w": 4844,
-      "lines5w": 164567
+      "commits5w": 6246,
+      "lines5w": 213964
+    },
+    {
+      "repo": "rhanka/engram",
+      "lastActivityAt": "2026-12-22T22:15:24Z",
+      "commits5w": 248,
+      "lines5w": 193516
     },
     {
       "repo": "rhanka/h2a",
       "lastActivityAt": "2026-12-22T10:50:41Z",
-      "commits5w": 1983,
-      "lines5w": 151956
+      "commits5w": 2167,
+      "lines5w": 167939
     }
   ],
   "topReposLast4Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-22T15:15:46Z",
-      "commits5w": 4401,
-      "lines5w": 533380
+      "lastActivityAt": "2026-12-22T21:06:54Z",
+      "commits5w": 4438,
+      "lines5w": 537331
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-22T02:55:03Z",
-      "commits5w": 1628,
-      "lines5w": 357350
-    },
-    {
-      "repo": "rhanka/engram",
-      "lastActivityAt": "2026-12-21T19:50:40Z",
-      "commits5w": 208,
-      "lines5w": 167311
+      "lastActivityAt": "2026-12-22T22:00:52Z",
+      "commits5w": 1630,
+      "lines5w": 357366
     },
     {
       "repo": "rhanka/bash",
       "lastActivityAt": "2026-12-22T09:50:53Z",
-      "commits5w": 4844,
-      "lines5w": 164567
+      "commits5w": 6246,
+      "lines5w": 213964
+    },
+    {
+      "repo": "rhanka/engram",
+      "lastActivityAt": "2026-12-22T22:15:24Z",
+      "commits5w": 248,
+      "lines5w": 193516
     },
     {
       "repo": "rhanka/h2a",
       "lastActivityAt": "2026-12-22T10:50:41Z",
-      "commits5w": 1983,
-      "lines5w": 151956
+      "commits5w": 2167,
+      "lines5w": 167939
     }
   ]
 }
