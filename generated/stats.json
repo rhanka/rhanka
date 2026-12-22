@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:59:34.825Z",
+  "generatedAt": "2026-12-22T03:50:34.964Z",
   "window": {
     "start": "2025-12-28T00:00:00.000Z",
     "end": "2026-12-26T23:59:59.999Z",
@@ -271,11 +271,11 @@
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
-      "count": 2988
+      "count": 4423
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "count": 1393
+      "count": 1980
     }
   ],
   "weeklyLines": [
@@ -581,15 +581,15 @@
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
-      "additions": 275885,
-      "deletions": 26787,
-      "net": 249098
+      "additions": 409757,
+      "deletions": 47611,
+      "net": 362146
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 152354,
-      "deletions": 16636,
-      "net": 135718
+      "additions": 231827,
+      "deletions": 54591,
+      "net": 177236
     }
   ],
   "weeklyLinesRaw": [
@@ -895,79 +895,79 @@
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
-      "additions": 396240,
-      "deletions": 41197,
-      "net": 355043
+      "additions": 608408,
+      "deletions": 72981,
+      "net": 535427
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 246294,
-      "deletions": 29006,
-      "net": 217288
+      "additions": 337595,
+      "deletions": 74631,
+      "net": 262964
     }
   ],
   "topReposLast5Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-21T22:43:46Z",
-      "commits5w": 3843,
-      "lines5w": 374439
+      "lastActivityAt": "2026-12-22T03:39:25Z",
+      "commits5w": 3890,
+      "lines5w": 376652
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-21T22:51:24Z",
-      "commits5w": 1618,
-      "lines5w": 355720
-    },
-    {
-      "repo": "rhanka/bash",
-      "lastActivityAt": "2026-12-21T22:15:41Z",
-      "commits5w": 1463,
-      "lines5w": 19137
+      "lastActivityAt": "2026-12-22T02:55:03Z",
+      "commits5w": 1628,
+      "lines5w": 357350
     },
     {
       "repo": "rhanka/sentbase",
       "lastActivityAt": "2026-12-21T15:49:23Z",
-      "commits5w": 61,
-      "lines5w": 17736
+      "commits5w": 255,
+      "lines5w": 71090
     },
     {
-      "repo": "rhanka/radar-immobilier",
-      "lastActivityAt": "2026-12-21T20:14:38Z",
-      "commits5w": 113,
-      "lines5w": 16569
+      "repo": "rhanka/bash",
+      "lastActivityAt": "2026-12-22T02:28:41Z",
+      "commits5w": 2577,
+      "lines5w": 64913
+    },
+    {
+      "repo": "rhanka/sentropic-apps",
+      "lastActivityAt": "2026-12-22T03:32:48Z",
+      "commits5w": 103,
+      "lines5w": 62686
     }
   ],
   "topReposLast4Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-21T22:43:46Z",
-      "commits5w": 3843,
-      "lines5w": 374439
+      "lastActivityAt": "2026-12-22T03:39:25Z",
+      "commits5w": 3890,
+      "lines5w": 376652
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-21T22:51:24Z",
-      "commits5w": 1618,
-      "lines5w": 355720
-    },
-    {
-      "repo": "rhanka/bash",
-      "lastActivityAt": "2026-12-21T22:15:41Z",
-      "commits5w": 1463,
-      "lines5w": 19137
+      "lastActivityAt": "2026-12-22T02:55:03Z",
+      "commits5w": 1628,
+      "lines5w": 357350
     },
     {
       "repo": "rhanka/sentbase",
       "lastActivityAt": "2026-12-21T15:49:23Z",
-      "commits5w": 61,
-      "lines5w": 17736
+      "commits5w": 255,
+      "lines5w": 71090
     },
     {
-      "repo": "rhanka/radar-immobilier",
-      "lastActivityAt": "2026-12-21T20:14:38Z",
-      "commits5w": 113,
-      "lines5w": 16569
+      "repo": "rhanka/bash",
+      "lastActivityAt": "2026-12-22T02:28:41Z",
+      "commits5w": 2577,
+      "lines5w": 64913
+    },
+    {
+      "repo": "rhanka/sentropic-apps",
+      "lastActivityAt": "2026-12-22T03:32:48Z",
+      "commits5w": 103,
+      "lines5w": 62686
     }
   ]
 }
