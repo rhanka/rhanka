@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:30:01.161Z",
+  "generatedAt": "2026-12-23T03:35:40.469Z",
   "window": {
     "start": "2025-12-28T00:00:00.000Z",
     "end": "2026-12-26T23:59:59.999Z",
@@ -267,7 +267,7 @@
     },
     {
       "weekStart": "2026-12-06T00:00:00.000Z",
-      "count": 3908
+      "count": 5632
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "count": 3171
+      "count": 3561
     }
   ],
   "weeklyLines": [
@@ -575,9 +575,9 @@
     },
     {
       "weekStart": "2026-12-06T00:00:00.000Z",
-      "additions": 271355,
-      "deletions": 65584,
-      "net": 205771
+      "additions": 481475,
+      "deletions": 96537,
+      "net": 384938
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 498513,
-      "deletions": 77136,
-      "net": 421377
+      "additions": 575662,
+      "deletions": 85231,
+      "net": 490431
     }
   ],
   "weeklyLinesRaw": [
@@ -889,9 +889,9 @@
     },
     {
       "weekStart": "2026-12-06T00:00:00.000Z",
-      "additions": 514220,
-      "deletions": 157579,
-      "net": 356641
+      "additions": 1025781,
+      "deletions": 212906,
+      "net": 812875
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
@@ -901,73 +901,73 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 616970,
-      "deletions": 104495,
-      "net": 512475
+      "additions": 702407,
+      "deletions": 116478,
+      "net": 585929
     }
   ],
   "topReposLast5Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-22T21:06:54Z",
-      "commits5w": 4438,
-      "lines5w": 537331
+      "lastActivityAt": "2026-12-23T00:48:47Z",
+      "commits5w": 4489,
+      "lines5w": 538897
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-22T22:00:52Z",
-      "commits5w": 1630,
-      "lines5w": 357366
+      "lastActivityAt": "2026-12-23T03:17:43Z",
+      "commits5w": 1693,
+      "lines5w": 369045
     },
     {
       "repo": "rhanka/bash",
-      "lastActivityAt": "2026-12-22T09:50:53Z",
-      "commits5w": 6246,
-      "lines5w": 213964
-    },
-    {
-      "repo": "rhanka/engram",
-      "lastActivityAt": "2026-12-22T22:15:24Z",
-      "commits5w": 248,
-      "lines5w": 193516
+      "lastActivityAt": "2026-12-23T03:16:47Z",
+      "commits5w": 6998,
+      "lines5w": 257825
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2026-12-22T10:50:41Z",
-      "commits5w": 2167,
-      "lines5w": 167939
+      "lastActivityAt": "2026-12-23T03:25:43Z",
+      "commits5w": 2557,
+      "lines5w": 248398
+    },
+    {
+      "repo": "rhanka/sentbase",
+      "lastActivityAt": "2026-12-23T02:21:22Z",
+      "commits5w": 1036,
+      "lines5w": 213827
     }
   ],
   "topReposLast4Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-22T21:06:54Z",
-      "commits5w": 4438,
-      "lines5w": 537331
+      "lastActivityAt": "2026-12-23T00:48:47Z",
+      "commits5w": 4489,
+      "lines5w": 538897
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-22T22:00:52Z",
-      "commits5w": 1630,
-      "lines5w": 357366
+      "lastActivityAt": "2026-12-23T03:17:43Z",
+      "commits5w": 1693,
+      "lines5w": 369045
     },
     {
       "repo": "rhanka/bash",
-      "lastActivityAt": "2026-12-22T09:50:53Z",
-      "commits5w": 6246,
-      "lines5w": 213964
-    },
-    {
-      "repo": "rhanka/engram",
-      "lastActivityAt": "2026-12-22T22:15:24Z",
-      "commits5w": 248,
-      "lines5w": 193516
+      "lastActivityAt": "2026-12-23T03:16:47Z",
+      "commits5w": 6998,
+      "lines5w": 257825
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2026-12-22T10:50:41Z",
-      "commits5w": 2167,
-      "lines5w": 167939
+      "lastActivityAt": "2026-12-23T03:25:43Z",
+      "commits5w": 2557,
+      "lines5w": 248398
+    },
+    {
+      "repo": "rhanka/sentbase",
+      "lastActivityAt": "2026-12-23T02:21:22Z",
+      "commits5w": 1036,
+      "lines5w": 213827
     }
   ]
 }
