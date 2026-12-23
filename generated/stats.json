@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:50:37.252Z",
+  "generatedAt": "2026-12-23T17:51:10.654Z",
   "window": {
     "start": "2025-12-28T00:00:00.000Z",
     "end": "2026-12-26T23:59:59.999Z",
@@ -155,127 +155,127 @@
     },
     {
       "weekStart": "2026-05-24T00:00:00.000Z",
-      "count": 1303
+      "count": 1476
     },
     {
       "weekStart": "2026-05-31T00:00:00.000Z",
-      "count": 2018
+      "count": 2034
     },
     {
       "weekStart": "2026-06-07T00:00:00.000Z",
-      "count": 1143
+      "count": 1234
     },
     {
       "weekStart": "2026-06-14T00:00:00.000Z",
-      "count": 679
+      "count": 748
     },
     {
       "weekStart": "2026-06-21T00:00:00.000Z",
-      "count": 710
+      "count": 723
     },
     {
       "weekStart": "2026-06-28T00:00:00.000Z",
-      "count": 275
+      "count": 325
     },
     {
       "weekStart": "2026-07-05T00:00:00.000Z",
-      "count": 169
+      "count": 175
     },
     {
       "weekStart": "2026-07-12T00:00:00.000Z",
-      "count": 173
+      "count": 242
     },
     {
       "weekStart": "2026-07-19T00:00:00.000Z",
-      "count": 150
+      "count": 205
     },
     {
       "weekStart": "2026-07-26T00:00:00.000Z",
-      "count": 415
+      "count": 436
     },
     {
       "weekStart": "2026-08-02T00:00:00.000Z",
-      "count": 264
+      "count": 350
     },
     {
       "weekStart": "2026-08-09T00:00:00.000Z",
-      "count": 537
+      "count": 569
     },
     {
       "weekStart": "2026-08-16T00:00:00.000Z",
-      "count": 218
+      "count": 229
     },
     {
       "weekStart": "2026-08-23T00:00:00.000Z",
-      "count": 51
+      "count": 75
     },
     {
       "weekStart": "2026-08-30T00:00:00.000Z",
-      "count": 776
+      "count": 940
     },
     {
       "weekStart": "2026-09-06T00:00:00.000Z",
-      "count": 88
+      "count": 171
     },
     {
       "weekStart": "2026-09-13T00:00:00.000Z",
-      "count": 125
+      "count": 76
     },
     {
       "weekStart": "2026-09-20T00:00:00.000Z",
-      "count": 760
+      "count": 723
     },
     {
       "weekStart": "2026-09-27T00:00:00.000Z",
-      "count": 174
+      "count": 161
     },
     {
       "weekStart": "2026-10-04T00:00:00.000Z",
-      "count": 263
+      "count": 236
     },
     {
       "weekStart": "2026-10-11T00:00:00.000Z",
-      "count": 1723
+      "count": 1714
     },
     {
       "weekStart": "2026-10-18T00:00:00.000Z",
-      "count": 1216
+      "count": 1307
     },
     {
       "weekStart": "2026-10-25T00:00:00.000Z",
-      "count": 2572
+      "count": 2771
     },
     {
       "weekStart": "2026-11-01T00:00:00.000Z",
-      "count": 2455
+      "count": 2640
     },
     {
       "weekStart": "2026-11-08T00:00:00.000Z",
-      "count": 2387
+      "count": 2383
     },
     {
       "weekStart": "2026-11-15T00:00:00.000Z",
-      "count": 819
+      "count": 1204
     },
     {
       "weekStart": "2026-11-22T00:00:00.000Z",
-      "count": 786
+      "count": 1286
     },
     {
       "weekStart": "2026-11-29T00:00:00.000Z",
-      "count": 2683
+      "count": 2678
     },
     {
       "weekStart": "2026-12-06T00:00:00.000Z",
-      "count": 6003
+      "count": 5948
     },
     {
       "weekStart": "2026-12-13T00:00:00.000Z",
-      "count": 7464
+      "count": 7436
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "count": 3904
+      "count": 4038
     }
   ],
   "weeklyLines": [
@@ -407,99 +407,99 @@
     },
     {
       "weekStart": "2026-05-24T00:00:00.000Z",
-      "additions": 190732,
-      "deletions": 16884,
-      "net": 173848
+      "additions": 205303,
+      "deletions": 19437,
+      "net": 185866
     },
     {
       "weekStart": "2026-05-31T00:00:00.000Z",
-      "additions": 450965,
-      "deletions": 36976,
-      "net": 413989
+      "additions": 460943,
+      "deletions": 39434,
+      "net": 421509
     },
     {
       "weekStart": "2026-06-07T00:00:00.000Z",
-      "additions": 253563,
-      "deletions": 18206,
-      "net": 235357
+      "additions": 329858,
+      "deletions": 22129,
+      "net": 307729
     },
     {
       "weekStart": "2026-06-14T00:00:00.000Z",
-      "additions": 389577,
-      "deletions": 19376,
-      "net": 370201
+      "additions": 424904,
+      "deletions": 28419,
+      "net": 396485
     },
     {
       "weekStart": "2026-06-21T00:00:00.000Z",
-      "additions": 167948,
-      "deletions": 9719,
-      "net": 158229
+      "additions": 181368,
+      "deletions": 11488,
+      "net": 169880
     },
     {
       "weekStart": "2026-06-28T00:00:00.000Z",
-      "additions": 109238,
-      "deletions": 6855,
-      "net": 102383
+      "additions": 138301,
+      "deletions": 14031,
+      "net": 124270
     },
     {
       "weekStart": "2026-07-05T00:00:00.000Z",
-      "additions": 9254,
-      "deletions": 639,
-      "net": 8615
+      "additions": 16040,
+      "deletions": 1026,
+      "net": 15014
     },
     {
       "weekStart": "2026-07-12T00:00:00.000Z",
-      "additions": 12146,
-      "deletions": 1210,
-      "net": 10936
+      "additions": 26612,
+      "deletions": 3372,
+      "net": 23240
     },
     {
       "weekStart": "2026-07-19T00:00:00.000Z",
-      "additions": 27717,
-      "deletions": 631,
-      "net": 27086
+      "additions": 37930,
+      "deletions": 3207,
+      "net": 34723
     },
     {
       "weekStart": "2026-07-26T00:00:00.000Z",
-      "additions": 34437,
-      "deletions": 2582,
-      "net": 31855
+      "additions": 38007,
+      "deletions": 2901,
+      "net": 35106
     },
     {
       "weekStart": "2026-08-02T00:00:00.000Z",
-      "additions": 7974,
-      "deletions": 733,
-      "net": 7241
+      "additions": 23110,
+      "deletions": 3769,
+      "net": 19341
     },
     {
       "weekStart": "2026-08-09T00:00:00.000Z",
-      "additions": 8616,
-      "deletions": 1050,
-      "net": 7566
+      "additions": 14554,
+      "deletions": 1600,
+      "net": 12954
     },
     {
       "weekStart": "2026-08-16T00:00:00.000Z",
-      "additions": 4845,
-      "deletions": 1502,
-      "net": 3343
+      "additions": 7145,
+      "deletions": 1872,
+      "net": 5273
     },
     {
       "weekStart": "2026-08-23T00:00:00.000Z",
-      "additions": 0,
-      "deletions": 0,
-      "net": 0
+      "additions": 5754,
+      "deletions": 1810,
+      "net": 3944
     },
     {
       "weekStart": "2026-08-30T00:00:00.000Z",
-      "additions": 33245,
-      "deletions": 7607,
-      "net": 25638
+      "additions": 65463,
+      "deletions": 11713,
+      "net": 53750
     },
     {
       "weekStart": "2026-09-06T00:00:00.000Z",
-      "additions": 864,
-      "deletions": 509,
-      "net": 355
+      "additions": 14828,
+      "deletions": 3210,
+      "net": 11618
     },
     {
       "weekStart": "2026-09-13T00:00:00.000Z",
@@ -533,39 +533,39 @@
     },
     {
       "weekStart": "2026-10-18T00:00:00.000Z",
-      "additions": 71924,
-      "deletions": 7032,
-      "net": 64892
+      "additions": 172289,
+      "deletions": 14936,
+      "net": 157353
     },
     {
       "weekStart": "2026-10-25T00:00:00.000Z",
-      "additions": 166137,
-      "deletions": 35774,
-      "net": 130363
+      "additions": 326026,
+      "deletions": 76271,
+      "net": 249755
     },
     {
       "weekStart": "2026-11-01T00:00:00.000Z",
-      "additions": 173536,
-      "deletions": 25933,
-      "net": 147603
+      "additions": 244515,
+      "deletions": 33481,
+      "net": 211034
     },
     {
       "weekStart": "2026-11-08T00:00:00.000Z",
-      "additions": 168718,
-      "deletions": 72952,
-      "net": 95766
+      "additions": 259792,
+      "deletions": 98481,
+      "net": 161311
     },
     {
       "weekStart": "2026-11-15T00:00:00.000Z",
-      "additions": 142776,
-      "deletions": 13644,
-      "net": 129132
+      "additions": 346563,
+      "deletions": 30650,
+      "net": 315913
     },
     {
       "weekStart": "2026-11-22T00:00:00.000Z",
-      "additions": 198032,
-      "deletions": 59332,
-      "net": 138700
+      "additions": 553847,
+      "deletions": 132537,
+      "net": 421310
     },
     {
       "weekStart": "2026-11-29T00:00:00.000Z",
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 647280,
-      "deletions": 94392,
-      "net": 552888
+      "additions": 675728,
+      "deletions": 205592,
+      "net": 470136
     }
   ],
   "weeklyLinesRaw": [
@@ -721,99 +721,99 @@
     },
     {
       "weekStart": "2026-05-24T00:00:00.000Z",
-      "additions": 287002,
-      "deletions": 36103,
-      "net": 250899
+      "additions": 324700,
+      "deletions": 39781,
+      "net": 284919
     },
     {
       "weekStart": "2026-05-31T00:00:00.000Z",
-      "additions": 619222,
-      "deletions": 136360,
-      "net": 482862
+      "additions": 631675,
+      "deletions": 138971,
+      "net": 492704
     },
     {
       "weekStart": "2026-06-07T00:00:00.000Z",
-      "additions": 286072,
-      "deletions": 26573,
-      "net": 259499
+      "additions": 391123,
+      "deletions": 31463,
+      "net": 359660
     },
     {
       "weekStart": "2026-06-14T00:00:00.000Z",
-      "additions": 587483,
-      "deletions": 35813,
-      "net": 551670
+      "additions": 629872,
+      "deletions": 45343,
+      "net": 584529
     },
     {
       "weekStart": "2026-06-21T00:00:00.000Z",
-      "additions": 284579,
-      "deletions": 31266,
-      "net": 253313
+      "additions": 299788,
+      "deletions": 33111,
+      "net": 266677
     },
     {
       "weekStart": "2026-06-28T00:00:00.000Z",
-      "additions": 177260,
-      "deletions": 19879,
-      "net": 157381
+      "additions": 222036,
+      "deletions": 28617,
+      "net": 193419
     },
     {
       "weekStart": "2026-07-05T00:00:00.000Z",
-      "additions": 14157,
-      "deletions": 3835,
-      "net": 10322
+      "additions": 28281,
+      "deletions": 14712,
+      "net": 13569
     },
     {
       "weekStart": "2026-07-12T00:00:00.000Z",
-      "additions": 17380,
-      "deletions": 2397,
-      "net": 14983
+      "additions": 32845,
+      "deletions": 4614,
+      "net": 28231
     },
     {
       "weekStart": "2026-07-19T00:00:00.000Z",
-      "additions": 37957,
-      "deletions": 3064,
-      "net": 34893
+      "additions": 51316,
+      "deletions": 5834,
+      "net": 45482
     },
     {
       "weekStart": "2026-07-26T00:00:00.000Z",
-      "additions": 39638,
-      "deletions": 4937,
-      "net": 34701
+      "additions": 44857,
+      "deletions": 5365,
+      "net": 39492
     },
     {
       "weekStart": "2026-08-02T00:00:00.000Z",
-      "additions": 10084,
-      "deletions": 2425,
-      "net": 7659
+      "additions": 34120,
+      "deletions": 5827,
+      "net": 28293
     },
     {
       "weekStart": "2026-08-09T00:00:00.000Z",
-      "additions": 11110,
-      "deletions": 1639,
-      "net": 9471
+      "additions": 19670,
+      "deletions": 2193,
+      "net": 17477
     },
     {
       "weekStart": "2026-08-16T00:00:00.000Z",
-      "additions": 9084,
-      "deletions": 2980,
-      "net": 6104
+      "additions": 11384,
+      "deletions": 3350,
+      "net": 8034
     },
     {
       "weekStart": "2026-08-23T00:00:00.000Z",
-      "additions": 1622,
-      "deletions": 139,
-      "net": 1483
+      "additions": 8036,
+      "deletions": 1949,
+      "net": 6087
     },
     {
       "weekStart": "2026-08-30T00:00:00.000Z",
-      "additions": 37544,
-      "deletions": 9179,
-      "net": 28365
+      "additions": 78536,
+      "deletions": 18601,
+      "net": 59935
     },
     {
       "weekStart": "2026-09-06T00:00:00.000Z",
-      "additions": 5856,
-      "deletions": 3537,
-      "net": 2319
+      "additions": 20820,
+      "deletions": 6452,
+      "net": 14368
     },
     {
       "weekStart": "2026-09-13T00:00:00.000Z",
@@ -847,39 +847,39 @@
     },
     {
       "weekStart": "2026-10-18T00:00:00.000Z",
-      "additions": 308601,
-      "deletions": 20349,
-      "net": 288252
+      "additions": 2005464,
+      "deletions": 66091,
+      "net": 1939373
     },
     {
       "weekStart": "2026-10-25T00:00:00.000Z",
-      "additions": 210528,
-      "deletions": 52351,
-      "net": 158177
+      "additions": 473035,
+      "deletions": 102434,
+      "net": 370601
     },
     {
       "weekStart": "2026-11-01T00:00:00.000Z",
-      "additions": 1087000,
-      "deletions": 42725,
-      "net": 1044275
+      "additions": 1326876,
+      "deletions": 86342,
+      "net": 1240534
     },
     {
       "weekStart": "2026-11-08T00:00:00.000Z",
-      "additions": 420928,
-      "deletions": 144691,
-      "net": 276237
+      "additions": 528498,
+      "deletions": 172971,
+      "net": 355527
     },
     {
       "weekStart": "2026-11-15T00:00:00.000Z",
-      "additions": 188117,
-      "deletions": 39465,
-      "net": 148652
+      "additions": 438789,
+      "deletions": 64571,
+      "net": 374218
     },
     {
       "weekStart": "2026-11-22T00:00:00.000Z",
-      "additions": 395019,
-      "deletions": 117191,
-      "net": 277828
+      "additions": 986958,
+      "deletions": 208423,
+      "net": 778535
     },
     {
       "weekStart": "2026-11-29T00:00:00.000Z",
@@ -901,73 +901,73 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 779402,
-      "deletions": 126717,
-      "net": 652685
+      "additions": 809798,
+      "deletions": 246782,
+      "net": 563016
     }
   ],
   "topReposLast5Weeks": [
     {
+      "repo": "rhanka/h2a",
+      "lastActivityAt": "2026-12-23T14:57:26Z",
+      "commits5w": 3056,
+      "lines5w": 622421
+    },
+    {
       "repo": "rhanka/sentropic",
       "lastActivityAt": "2026-12-23T00:48:47Z",
       "commits5w": 4489,
       "lines5w": 538897
     },
     {
-      "repo": "rhanka/h2a",
-      "lastActivityAt": "2026-12-23T03:25:43Z",
-      "commits5w": 2905,
-      "lines5w": 393952
+      "repo": "rhanka/engram",
+      "lastActivityAt": "2026-12-23T12:39:39Z",
+      "commits5w": 454,
+      "lines5w": 416937
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-23T03:17:43Z",
-      "commits5w": 1693,
+      "lastActivityAt": "2026-12-23T13:18:18Z",
+      "commits5w": 1695,
       "lines5w": 369045
-    },
-    {
-      "repo": "rhanka/engram",
-      "lastActivityAt": "2026-12-23T02:59:05Z",
-      "commits5w": 383,
-      "lines5w": 316153
     },
     {
       "repo": "rhanka/bash",
       "lastActivityAt": "2026-12-23T03:16:47Z",
-      "commits5w": 7839,
-      "lines5w": 311073
+      "commits5w": 7961,
+      "lines5w": 351276
     }
   ],
   "topReposLast4Weeks": [
     {
+      "repo": "rhanka/h2a",
+      "lastActivityAt": "2026-12-23T14:57:26Z",
+      "commits5w": 3056,
+      "lines5w": 622421
+    },
+    {
       "repo": "rhanka/sentropic",
       "lastActivityAt": "2026-12-23T00:48:47Z",
       "commits5w": 4489,
       "lines5w": 538897
     },
     {
-      "repo": "rhanka/h2a",
-      "lastActivityAt": "2026-12-23T03:25:43Z",
-      "commits5w": 2905,
-      "lines5w": 393952
+      "repo": "rhanka/engram",
+      "lastActivityAt": "2026-12-23T12:39:39Z",
+      "commits5w": 454,
+      "lines5w": 416937
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-23T03:17:43Z",
-      "commits5w": 1693,
+      "lastActivityAt": "2026-12-23T13:18:18Z",
+      "commits5w": 1695,
       "lines5w": 369045
-    },
-    {
-      "repo": "rhanka/engram",
-      "lastActivityAt": "2026-12-23T02:59:05Z",
-      "commits5w": 383,
-      "lines5w": 316153
     },
     {
       "repo": "rhanka/bash",
       "lastActivityAt": "2026-12-23T03:16:47Z",
-      "commits5w": 7839,
-      "lines5w": 311073
+      "commits5w": 7961,
+      "lines5w": 351276
     }
   ]
 }
