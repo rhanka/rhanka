@@ -10,11 +10,11 @@
 <line x1="64" y1="148" x2="734" y2="148" stroke="#eef2f6" stroke-width="1"/>
 <line x1="64" y1="180" x2="734" y2="180" stroke="#eef2f6" stroke-width="1"/>
 <line x1="64" y1="116" x2="734" y2="116" stroke="#8c959f" stroke-width="1"/>
-<text x="746" y="60" fill="#57606a" font-size="10" text-anchor="start">+751k</text>
-<text x="746" y="90" fill="#57606a" font-size="10" text-anchor="start">+375k</text>
+<text x="746" y="60" fill="#57606a" font-size="10" text-anchor="start">+753k</text>
+<text x="746" y="90" fill="#57606a" font-size="10" text-anchor="start">+376k</text>
 <text x="746" y="120" fill="#57606a" font-size="10" text-anchor="start">0</text>
-<text x="746" y="152" fill="#57606a" font-size="10" text-anchor="start">-375k</text>
-<text x="746" y="184" fill="#57606a" font-size="10" text-anchor="start">-751k</text>
+<text x="746" y="152" fill="#57606a" font-size="10" text-anchor="start">-376k</text>
+<text x="746" y="184" fill="#57606a" font-size="10" text-anchor="start">-753k</text>
 <rect x="579" y="28" width="10" height="10" rx="2" fill="#1a7f37"/>
 <text x="594" y="37" fill="#57606a" font-size="11">Additions</text>
 <rect x="659" y="28" width="10" height="10" rx="2" fill="#cf222e"/>
@@ -260,22 +260,22 @@
 <title>2026-10-04: +11985 / -1161 lines</title>
 </rect>
 <rect x="597" y="106" width="7" height="10" rx="2" fill="#1a7f37">
-<title>2026-10-11: +119536 / -11573 lines</title>
+<title>2026-10-11: +128891 / -12686 lines</title>
 </rect>
 <rect x="597" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-10-11: +119536 / -11573 lines</title>
+<title>2026-10-11: +128891 / -12686 lines</title>
 </rect>
-<rect x="610" y="102" width="7" height="14" rx="2" fill="#1a7f37">
-<title>2026-10-18: +172289 / -14936 lines</title>
+<rect x="610" y="92" width="7" height="24" rx="2" fill="#1a7f37">
+<title>2026-10-18: +300635 / -21998 lines</title>
 </rect>
-<rect x="610" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-10-18: +172289 / -14936 lines</title>
+<rect x="610" y="116" width="7" height="2" rx="2" fill="#cf222e">
+<title>2026-10-18: +300635 / -21998 lines</title>
 </rect>
-<rect x="623" y="87" width="7" height="29" rx="2" fill="#1a7f37">
-<title>2026-10-25: +358516 / -88459 lines</title>
+<rect x="623" y="86" width="7" height="30" rx="2" fill="#1a7f37">
+<title>2026-10-25: +380308 / -91611 lines</title>
 </rect>
 <rect x="623" y="116" width="7" height="8" rx="2" fill="#cf222e">
-<title>2026-10-25: +358516 / -88459 lines</title>
+<title>2026-10-25: +380308 / -91611 lines</title>
 </rect>
 <rect x="636" y="91" width="7" height="25" rx="2" fill="#1a7f37">
 <title>2026-11-01: +314777 / -44856 lines</title>
@@ -319,11 +319,11 @@
 <rect x="714" y="116" width="7" height="7" rx="2" fill="#cf222e">
 <title>2026-12-13: +750889 / -87070 lines</title>
 </rect>
-<rect x="727" y="58" width="7" height="58" rx="2" fill="#1a7f37">
-<title>2026-12-20: +731973 / -216982 lines</title>
+<rect x="727" y="56" width="7" height="60" rx="2" fill="#1a7f37">
+<title>2026-12-20: +752682 / -219927 lines</title>
 </rect>
-<rect x="727" y="116" width="7" height="18" rx="2" fill="#cf222e">
-<title>2026-12-20: +731973 / -216982 lines</title>
+<rect x="727" y="116" width="7" height="19" rx="2" fill="#cf222e">
+<title>2026-12-20: +752682 / -219927 lines</title>
 </rect>
 <text x="67.5" y="214" fill="#57606a" font-size="10" text-anchor="middle">Dec</text>
 <text x="80.5" y="214" fill="#57606a" font-size="10" text-anchor="middle">Jan</text>
