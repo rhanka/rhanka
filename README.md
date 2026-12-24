@@ -20,7 +20,7 @@
 │ 29 novembre │ 2 683 ↑↑ │  +354 756 / −47 938 │ +306 818 │
 │ 6 décembre  │ 6 003 ↑↑ │ +516 949 / −106 467 │ +410 482 │
 │ 13 décembre │ 7 464 ↑↑ │  +750 889 / −87 070 │ +663 819 │
-│ 20 décembre │ 5 227 ↓↓ │ +788 945 / −225 906 │ +563 039 │
+│ 20 décembre │ 5 457 ↓↓ │ +808 320 / −228 515 │ +579 805 │
 └─────────────┴──────────┴─────────────────────┴──────────┘
 
 🏆 Top 5 repos (5 sem glissantes) — par lignes modifiées
@@ -29,10 +29,10 @@
 │ # │ Repo                           │ Lignes 5s │ Commits 5s │ Dernière activité │
 ├───┼────────────────────────────────┼───────────┼────────────┼───────────────────┤
 │ 1 │ rhanka/h2a                     │   622 421 │      3 056 │ 23 décembre 14:57 │
-│ 2 │ rhanka/sentropic               │   554 954 │      4 678 │ 24 décembre 08:43 │
-│ 3 │ rhanka/engram                  │   416 937 │        454 │ 23 décembre 12:39 │
-│ 4 │ rhanka/sent-tech-design-system │   369 045 │      1 697 │ 23 décembre 19:33 │
-│ 5 │ rhanka/bash                    │   351 276 │      7 961 │ 23 décembre 03:16 │
+│ 2 │ rhanka/sentropic               │   558 535 │      4 742 │ 24 décembre 15:55 │
+│ 3 │ rhanka/engram                  │   419 373 │        456 │ 24 décembre 15:26 │
+│ 4 │ rhanka/sent-tech-design-system │   372 556 │      1 714 │ 24 décembre 17:22 │
+│ 5 │ rhanka/bash                    │   352 334 │      7 974 │ 24 décembre 14:58 │
 └───┴────────────────────────────────┴───────────┴────────────┴───────────────────┘
 ```
 
