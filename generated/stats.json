@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:54:11.337Z",
+  "generatedAt": "2026-12-27T21:22:12.966Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -271,11 +271,11 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "count": 7263
+      "count": 7280
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 136
+      "count": 220
     }
   ],
   "weeklyLines": [
@@ -581,15 +581,15 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 1040304,
-      "deletions": 263980,
-      "net": 776324
+      "additions": 1044876,
+      "deletions": 264267,
+      "net": 780609
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 60133,
-      "deletions": 2306,
-      "net": 57827
+      "additions": 80615,
+      "deletions": 10540,
+      "net": 70075
     }
   ],
   "weeklyLinesRaw": [
@@ -895,35 +895,35 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 1834723,
-      "deletions": 322012,
-      "net": 1512711
+      "additions": 1843160,
+      "deletions": 322342,
+      "net": 1520818
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 106966,
-      "deletions": 3428,
-      "net": 103538
+      "additions": 129182,
+      "deletions": 13834,
+      "net": 115348
     }
   ],
   "topReposLast5Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-27T13:08:16Z",
-      "commits5w": 5915,
-      "lines5w": 664313
+      "lastActivityAt": "2026-12-27T19:57:09Z",
+      "commits5w": 5935,
+      "lines5w": 665248
     },
     {
       "repo": "rhanka/stp-games",
-      "lastActivityAt": "2026-12-27T16:05:17Z",
-      "commits5w": 2161,
-      "lines5w": 499452
+      "lastActivityAt": "2026-12-27T20:15:24Z",
+      "commits5w": 2170,
+      "lines5w": 508180
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2026-12-27T16:22:41Z",
-      "commits5w": 2925,
-      "lines5w": 480534
+      "lastActivityAt": "2026-12-27T20:09:13Z",
+      "commits5w": 2939,
+      "lines5w": 482931
     },
     {
       "repo": "rhanka/sent-tech-design-system",
@@ -934,29 +934,29 @@
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2026-12-27T13:56:33Z",
-      "commits5w": 394,
-      "lines5w": 314849
+      "lastActivityAt": "2026-12-27T19:46:16Z",
+      "commits5w": 396,
+      "lines5w": 318549
     }
   ],
   "topReposLast4Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-27T13:08:16Z",
-      "commits5w": 5915,
-      "lines5w": 664313
+      "lastActivityAt": "2026-12-27T19:57:09Z",
+      "commits5w": 5935,
+      "lines5w": 665248
     },
     {
       "repo": "rhanka/stp-games",
-      "lastActivityAt": "2026-12-27T16:05:17Z",
-      "commits5w": 2161,
-      "lines5w": 499452
+      "lastActivityAt": "2026-12-27T20:15:24Z",
+      "commits5w": 2170,
+      "lines5w": 508180
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2026-12-27T16:22:41Z",
-      "commits5w": 2925,
-      "lines5w": 480534
+      "lastActivityAt": "2026-12-27T20:09:13Z",
+      "commits5w": 2939,
+      "lines5w": 482931
     },
     {
       "repo": "rhanka/sent-tech-design-system",
@@ -967,9 +967,9 @@
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2026-12-27T13:56:33Z",
-      "commits5w": 394,
-      "lines5w": 314849
+      "lastActivityAt": "2026-12-27T19:46:16Z",
+      "commits5w": 396,
+      "lines5w": 318549
     }
   ]
 }
