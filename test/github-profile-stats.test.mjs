@@ -658,7 +658,7 @@ test('buildLiveStats filters noisy file paths from line totals while preserving 
     excludeRepos: [],
     windowWeeks: 1,
     lineFilters: {
-      excludePathGlobs: ['**/.graphify/**', '**/*.json', '**/*.txt']
+      excludePathGlobs: ['**/.engram/**', '**/*.json', '**/*.txt']
     }
   };
 
@@ -697,7 +697,7 @@ test('buildLiveStats filters noisy file paths from line totals while preserving 
       },
       files: [
         { filename: 'src/index.ts', additions: 10, deletions: 2 },
-        { filename: '.graphify/graph.json', additions: 90, deletions: 10 },
+        { filename: '.engram/graph.json', additions: 90, deletions: 10 },
         { filename: 'data/config.json', additions: 10, deletions: 3 },
         { filename: 'corpus/story.txt', additions: 5, deletions: 1 }
       ]
@@ -754,7 +754,7 @@ test('retainRequiredRepoCoverageFromPrevious carries forward sentinel rows when 
   const retained = retainRequiredRepoCoverageFromPrevious({
     topReposLast5Weeks: [
       { repo: 'rhanka/sent-tech-design-system', lines5w: 512235, commits5w: 100, lastActivityAt: '2026-04-30T12:00:00.000Z' },
-      { repo: 'rhanka/graphify', lines5w: 120000, commits5w: 50, lastActivityAt: '2026-04-30T12:00:00.000Z' },
+      { repo: 'rhanka/engram', lines5w: 120000, commits5w: 50, lastActivityAt: '2026-04-30T12:00:00.000Z' },
       { repo: 'rhanka/sentropic', lines5w: 0, commits5w: 0, lastActivityAt: null }
     ]
   }, {
@@ -786,7 +786,7 @@ test('findRequiredRepoCoverageFailure requires sentinel high-volume repos', () =
     findRequiredRepoCoverageFailure({
       topReposLast5Weeks: [
         { repo: 'rhanka/sent-tech-design-system', lines5w: 512235 },
-        { repo: 'rhanka/graphify', lines5w: 91282 }
+        { repo: 'rhanka/engram', lines5w: 91282 }
       ]
     }),
     /sentropic/

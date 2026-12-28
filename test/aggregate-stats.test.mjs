@@ -12,14 +12,14 @@ test('aggregateStats aligns weekly series and ranks repos by lines changed in th
 
   const commits = [
     {
-      repo: 'rhanka/graphify',
+      repo: 'rhanka/engram',
       weekStart: '2026-04-19T00:00:00.000Z',
       authoredAt: '2026-04-20T10:00:00.000Z',
       additions: 10,
       deletions: 2
     },
     {
-      repo: 'rhanka/graphify',
+      repo: 'rhanka/engram',
       weekStart: '2026-04-19T00:00:00.000Z',
       authoredAt: '2026-04-22T08:00:00.000Z',
       additions: 4,
@@ -52,7 +52,7 @@ test('aggregateStats aligns weekly series and ranks repos by lines changed in th
 
   assert.deepEqual(summary.topReposLast5Weeks, [
     {
-      repo: 'rhanka/graphify',
+      repo: 'rhanka/engram',
       lastActivityAt: '2026-04-22T08:00:00.000Z',
       commits5w: 2,
       lines5w: 17
@@ -123,14 +123,14 @@ test('aggregateStats ignores commits outside the five-week window', () => {
     weeks,
     commits: [
       {
-        repo: 'rhanka/graphify',
+        repo: 'rhanka/engram',
         weekStart: '2026-04-26T00:00:00.000Z',
         authoredAt: '2026-04-27T09:00:00.000Z',
         additions: 3,
         deletions: 5
       },
       {
-        repo: 'rhanka/graphify',
+        repo: 'rhanka/engram',
         weekStart: '2026-03-22T00:00:00.000Z',
         authoredAt: '2026-03-23T09:00:00.000Z',
         additions: 100,
@@ -141,7 +141,7 @@ test('aggregateStats ignores commits outside the five-week window', () => {
 
   assert.deepEqual(summary.topReposLast5Weeks, [
     {
-      repo: 'rhanka/graphify',
+      repo: 'rhanka/engram',
       lastActivityAt: '2026-04-27T09:00:00.000Z',
       commits5w: 1,
       lines5w: 8
@@ -156,7 +156,7 @@ test('aggregateStats reads commit.stats when root line counts are absent', () =>
     weeks,
     commits: [
       {
-        repo: 'rhanka/graphify',
+        repo: 'rhanka/engram',
         weekStart: '2026-04-26T00:00:00.000Z',
         authoredAt: '2026-04-27T09:00:00.000Z',
         commit: { stats: { additions: 7, deletions: 4 } }
@@ -174,7 +174,7 @@ test('aggregateStats reads commit.stats when root line counts are absent', () =>
 
   assert.deepEqual(summary.topReposLast5Weeks, [
     {
-      repo: 'rhanka/graphify',
+      repo: 'rhanka/engram',
       lastActivityAt: '2026-04-27T09:00:00.000Z',
       commits5w: 1,
       lines5w: 11
@@ -189,7 +189,7 @@ test('aggregateStats prefers root line counts over commit.stats', () => {
     weeks,
     commits: [
       {
-        repo: 'rhanka/graphify',
+        repo: 'rhanka/engram',
         weekStart: '2026-04-26T00:00:00.000Z',
         authoredAt: '2026-04-27T09:00:00.000Z',
         additions: 3,
@@ -210,7 +210,7 @@ test('aggregateStats prefers root line counts over commit.stats', () => {
 
   assert.deepEqual(summary.topReposLast5Weeks, [
     {
-      repo: 'rhanka/graphify',
+      repo: 'rhanka/engram',
       lastActivityAt: '2026-04-27T09:00:00.000Z',
       commits5w: 1,
       lines5w: 8

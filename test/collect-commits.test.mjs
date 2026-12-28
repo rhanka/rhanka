@@ -21,7 +21,7 @@ test('dedupeCommitsBySha keeps the first commit for each sha across duplicated f
 });
 
 test('toCollectedCommit normalizes authored commits to their utc week bucket', () => {
-  const collected = toCollectedCommit('rhanka/graphify', {
+  const collected = toCollectedCommit('rhanka/engram', {
     sha: 'c3',
     commit: {
       author: {
@@ -34,7 +34,7 @@ test('toCollectedCommit normalizes authored commits to their utc week bucket', (
 
   assert.deepEqual(collected, {
     sha: 'c3',
-    repo: 'rhanka/graphify',
+    repo: 'rhanka/engram',
     authorName: 'Graph Author',
     authorEmail: 'graph@example.com',
     authoredAt: '2026-04-29T11:00:00.000Z',
@@ -55,18 +55,18 @@ test('toCollectedCommit normalizes authored commits to their utc week bucket', (
 test('toCollectedCommit tolerates a partial payload and preserves the full rest commit', () => {
   const apiCommit = {
     sha: 'd4',
-    url: 'https://api.github.com/repos/rhanka/graphify/commits/d4',
-    html_url: 'https://github.com/rhanka/graphify/commit/d4',
+    url: 'https://api.github.com/repos/rhanka/engram/commits/d4',
+    html_url: 'https://github.com/rhanka/engram/commit/d4',
     commit: {
       message: 'Missing author block'
     }
   };
 
-  const collected = toCollectedCommit('rhanka/graphify', apiCommit);
+  const collected = toCollectedCommit('rhanka/engram', apiCommit);
 
   assert.deepEqual(collected, {
     sha: 'd4',
-    repo: 'rhanka/graphify',
+    repo: 'rhanka/engram',
     authorName: null,
     authorEmail: null,
     authoredAt: null,
@@ -79,14 +79,14 @@ test('buildListCommitsPath builds the commits rest path with filters and paginat
   assert.equal(
     buildListCommitsPath({
       owner: 'rhanka',
-      repo: 'graphify',
+      repo: 'engram',
       branch: 'main',
       author: 'graph-author',
       since: '2026-04-01T00:00:00.000Z',
       until: '2026-04-30T23:59:59.999Z',
       page: 3
     }),
-      '/repos/rhanka/graphify/commits?sha=main&author=graph-author&since=2026-04-01T00%3A00%3A00.000Z&until=2026-04-30T23%3A59%3A59.999Z&per_page=100&page=3'
+      '/repos/rhanka/engram/commits?sha=main&author=graph-author&since=2026-04-01T00%3A00%3A00.000Z&until=2026-04-30T23%3A59%3A59.999Z&per_page=100&page=3'
   );
 });
 
@@ -94,12 +94,12 @@ test('buildListCommitsPath omits optional empty filters', () => {
   assert.equal(
     buildListCommitsPath({
       owner: 'rhanka',
-      repo: 'graphify',
+      repo: 'engram',
       since: '2026-04-01T00:00:00.000Z',
       until: '2026-04-30T23:59:59.999Z',
       page: 1
     }),
-    '/repos/rhanka/graphify/commits?since=2026-04-01T00%3A00%3A00.000Z&until=2026-04-30T23%3A59%3A59.999Z&per_page=100&page=1'
+    '/repos/rhanka/engram/commits?since=2026-04-01T00%3A00%3A00.000Z&until=2026-04-30T23%3A59%3A59.999Z&per_page=100&page=1'
   );
 });
 
@@ -107,18 +107,18 @@ test('buildListCommitsPath omits optional empty filters', () => {
   assert.equal(
     buildListCommitsPath({
       owner: 'rhanka',
-      repo: 'graphify',
+      repo: 'engram',
       since: '2026-04-01T00:00:00.000Z',
       until: '2026-04-30T23:59:59.999Z',
       page: 1
     }),
-    '/repos/rhanka/graphify/commits?since=2026-04-01T00%3A00%3A00.000Z&until=2026-04-30T23%3A59%3A59.999Z&per_page=100&page=1'
+    '/repos/rhanka/engram/commits?since=2026-04-01T00%3A00%3A00.000Z&until=2026-04-30T23%3A59%3A59.999Z&per_page=100&page=1'
   );
 });
 
 test('fetchCommitDetails requests the full REST commit payload for a sha', async () => {
-  const commit = await fetchCommitDetails('rhanka', 'graphify', 'abc123', 'secret-token', async (url, init) => {
-    assert.equal(url, 'https://api.github.com/repos/rhanka/graphify/commits/abc123');
+  const commit = await fetchCommitDetails('rhanka', 'engram', 'abc123', 'secret-token', async (url, init) => {
+    assert.equal(url, 'https://api.github.com/repos/rhanka/engram/commits/abc123');
     assert.equal(init.headers.Authorization, 'Bearer secret-token');
 
     return {

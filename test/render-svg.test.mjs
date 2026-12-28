@@ -103,7 +103,7 @@ test('renderTopReposTable renders the expected boxed table', () => {
   assert.equal(
     renderTopReposTable([
       {
-        repo: 'rhanka/graphify',
+        repo: 'rhanka/engram',
         lastActivityAt: '2026-04-27T09:00:00.000Z',
         commits5w: 3,
         lines5w: 42
@@ -116,12 +116,12 @@ test('renderTopReposTable renders the expected boxed table', () => {
       }
     ]),
     [
-      '┌───┬─────────────────┬───────────┬────────────┬───────────────────┐',
-      '│ # │ Repo            │ Lignes 5s │ Commits 5s │ Dernière activité │',
-      '├───┼─────────────────┼───────────┼────────────┼───────────────────┤',
-      '│ 1 │ rhanka/graphify │        42 │          3 │ 27 avril 09:00    │',
-      '│ 2 │ rhanka/rhanka   │         8 │          1 │ 26 avril 10:15    │',
-      '└───┴─────────────────┴───────────┴────────────┴───────────────────┘'
+      '┌───┬───────────────┬───────────┬────────────┬───────────────────┐',
+      '│ # │ Repo          │ Lignes 5s │ Commits 5s │ Dernière activité │',
+      '├───┼───────────────┼───────────┼────────────┼───────────────────┤',
+      '│ 1 │ rhanka/engram │        42 │          3 │ 27 avril 09:00    │',
+      '│ 2 │ rhanka/rhanka │         8 │          1 │ 26 avril 10:15    │',
+      '└───┴───────────────┴───────────┴────────────┴───────────────────┘'
     ].join('\n')
   );
 });

@@ -9,14 +9,14 @@ import {
 
 test('mergeCandidateRepos merges GraphQL repos with manual includes and excludes', () => {
   const repos = mergeCandidateRepos({
-    discoveredRepos: ['rhanka/graphify', 'rhanka/rhanka'],
+    discoveredRepos: ['rhanka/engram', 'rhanka/rhanka'],
     includeRepos: ['matchID-project/deces-dataprep'],
     excludeRepos: ['rhanka/rhanka']
   });
 
   assert.deepEqual(repos, [
     'matchID-project/deces-dataprep',
-    'rhanka/graphify'
+    'rhanka/engram'
   ]);
 });
 
@@ -35,7 +35,7 @@ test('contributionReposFromGraphql returns repository names and default branches
           },
           {
             repository: {
-              nameWithOwner: 'rhanka/graphify',
+              nameWithOwner: 'rhanka/engram',
               defaultBranchRef: {
                 name: 'master'
               }
@@ -47,7 +47,7 @@ test('contributionReposFromGraphql returns repository names and default branches
   });
 
   assert.deepEqual(repos, [
-    { repo: 'rhanka/graphify', defaultBranch: 'master' },
+    { repo: 'rhanka/engram', defaultBranch: 'master' },
     { repo: 'rhanka/rhanka', defaultBranch: 'main' }
   ]);
 });
@@ -75,10 +75,10 @@ test('discoverRepos unions repos across chunked windows and prefers a known defa
   const requestedRanges = [];
   const payloadsByFrom = {
     '2025-07-01T00:00:00.000Z': [
-      { repository: { nameWithOwner: 'rhanka/graphify', defaultBranchRef: null } }
+      { repository: { nameWithOwner: 'rhanka/engram', defaultBranchRef: null } }
     ],
     '2025-09-29T00:00:00.000Z': [
-      { repository: { nameWithOwner: 'rhanka/graphify', defaultBranchRef: { name: 'main' } } },
+      { repository: { nameWithOwner: 'rhanka/engram', defaultBranchRef: { name: 'main' } } },
       { repository: { nameWithOwner: 'rhanka/geo', defaultBranchRef: { name: 'main' } } }
     ]
   };
@@ -113,8 +113,8 @@ test('discoverRepos unions repos across chunked windows and prefers a known defa
 
   assert.equal(requestedRanges.length, 5);
   assert.deepEqual(repos, [
-    { repo: 'rhanka/geo', defaultBranch: 'main' },
-    { repo: 'rhanka/graphify', defaultBranch: 'main' }
+    { repo: 'rhanka/engram', defaultBranch: 'main' },
+    { repo: 'rhanka/geo', defaultBranch: 'main' }
   ]);
 });
 
@@ -141,7 +141,7 @@ test('discoverRepos queries GitHub GraphQL with the requested login, window and 
                   commitContributionsByRepository: [
                     {
                       repository: {
-                        nameWithOwner: 'rhanka/graphify',
+                        nameWithOwner: 'rhanka/engram',
                         defaultBranchRef: { name: 'main' }
                       }
                     }
@@ -163,6 +163,6 @@ test('discoverRepos queries GitHub GraphQL with the requested login, window and 
     to: '2026-04-30T23:59:59.999Z'
   });
   assert.deepEqual(repos, [
-    { repo: 'rhanka/graphify', defaultBranch: 'main' }
+    { repo: 'rhanka/engram', defaultBranch: 'main' }
   ]);
 });

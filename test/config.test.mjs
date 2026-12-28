@@ -8,13 +8,13 @@ test('normalizeConfig keeps unique identities and repo overrides', () => {
       logins: ['rhanka', 'rhanka'],
       emails: ['fabien.antoine@gmail.com', 'fabien.antoine@m4x.org']
     },
-    includeRepos: ['rhanka/graphify'],
+    includeRepos: ['rhanka/engram'],
     excludeRepos: ['rhanka/archive'],
     windowWeeks: 52,
     lineFilters: {
       excludePathGlobs: [
-        '**/.graphify/**',
-        '**/.graphify/**',
+        '**/.engram/**',
+        '**/.engram/**',
         '**/package-lock.json'
       ]
     }
@@ -25,11 +25,11 @@ test('normalizeConfig keeps unique identities and repo overrides', () => {
     'fabien.antoine@gmail.com',
     'fabien.antoine@m4x.org'
   ]);
-  assert.deepEqual(config.includeRepos, ['rhanka/graphify']);
+  assert.deepEqual(config.includeRepos, ['rhanka/engram']);
   assert.deepEqual(config.excludeRepos, ['rhanka/archive']);
   assert.equal(config.windowWeeks, 52);
   assert.deepEqual(config.lineFilters.excludePathGlobs, [
-    '**/.graphify/**',
+    '**/.engram/**',
     '**/package-lock.json'
   ]);
 });
