@@ -325,11 +325,11 @@
 <rect x="714" y="116" width="7" height="16" rx="2" fill="#cf222e">
 <title>2026-12-20: +1044876 / -264267 lines</title>
 </rect>
-<rect x="727" y="111" width="7" height="5" rx="2" fill="#1a7f37">
-<title>2026-12-27: +93995 / -13336 lines</title>
+<rect x="727" y="108" width="7" height="8" rx="2" fill="#1a7f37">
+<title>2026-12-27: +134224 / -24932 lines</title>
 </rect>
-<rect x="727" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-12-27: +93995 / -13336 lines</title>
+<rect x="727" y="116" width="7" height="2" rx="2" fill="#cf222e">
+<title>2026-12-27: +134224 / -24932 lines</title>
 </rect>
 <text x="67.5" y="214" fill="#57606a" font-size="10" text-anchor="middle">Jan</text>
 <text x="119.5" y="214" fill="#57606a" font-size="10" text-anchor="middle">Feb</text>
