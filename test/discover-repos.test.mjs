@@ -113,8 +113,8 @@ test('discoverRepos unions repos across chunked windows and prefers a known defa
 
   assert.equal(requestedRanges.length, 5);
   assert.deepEqual(repos, [
-    { repo: 'rhanka/geo', defaultBranch: 'main' },
-    { repo: 'rhanka/engram', defaultBranch: 'main' }
+    { repo: 'rhanka/engram', defaultBranch: 'main' },
+    { repo: 'rhanka/geo', defaultBranch: 'main' }
   ]);
 });
 
