@@ -10,11 +10,11 @@
 <line x1="64" y1="148" x2="734" y2="148" stroke="#eef2f6" stroke-width="1"/>
 <line x1="64" y1="180" x2="734" y2="180" stroke="#eef2f6" stroke-width="1"/>
 <line x1="64" y1="116" x2="734" y2="116" stroke="#8c959f" stroke-width="1"/>
-<text x="746" y="60" fill="#57606a" font-size="10" text-anchor="start">+1.3M</text>
-<text x="746" y="90" fill="#57606a" font-size="10" text-anchor="start">+638k</text>
+<text x="746" y="60" fill="#57606a" font-size="10" text-anchor="start">+1.4M</text>
+<text x="746" y="90" fill="#57606a" font-size="10" text-anchor="start">+704k</text>
 <text x="746" y="120" fill="#57606a" font-size="10" text-anchor="start">0</text>
-<text x="746" y="152" fill="#57606a" font-size="10" text-anchor="start">-638k</text>
-<text x="746" y="184" fill="#57606a" font-size="10" text-anchor="start">-1.3M</text>
+<text x="746" y="152" fill="#57606a" font-size="10" text-anchor="start">-704k</text>
+<text x="746" y="184" fill="#57606a" font-size="10" text-anchor="start">-1.4M</text>
 <rect x="579" y="28" width="10" height="10" rx="2" fill="#1a7f37"/>
 <text x="594" y="37" fill="#57606a" font-size="11">Additions</text>
 <rect x="659" y="28" width="10" height="10" rx="2" fill="#cf222e"/>
@@ -56,18 +56,18 @@
 <title>2026-02-08: +30149 / -10555 lines</title>
 </rect>
 <rect x="142" y="114" width="7" height="2" rx="2" fill="#1a7f37">
-<title>2026-02-15: +48937 / -11056 lines</title>
+<title>2026-02-15: +50126 / -11069 lines</title>
 </rect>
 <rect x="142" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-02-15: +48937 / -11056 lines</title>
+<title>2026-02-15: +50126 / -11069 lines</title>
 </rect>
 <rect x="155" y="114" width="7" height="2" rx="2" fill="#1a7f37">
-<title>2026-02-22: +50951 / -10894 lines</title>
+<title>2026-02-22: +54753 / -17597 lines</title>
 </rect>
 <rect x="155" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-02-22: +50951 / -10894 lines</title>
+<title>2026-02-22: +54753 / -17597 lines</title>
 </rect>
-<rect x="168" y="112" width="7" height="4" rx="2" fill="#1a7f37">
+<rect x="168" y="113" width="7" height="3" rx="2" fill="#1a7f37">
 <title>2026-03-01: +77184 / -16596 lines</title>
 </rect>
 <rect x="168" y="116" width="7" height="1" rx="2" fill="#cf222e">
@@ -86,10 +86,10 @@
 <title>2026-03-15: +9192 / -5058 lines</title>
 </rect>
 <rect x="207" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-03-22: +20087 / -9594 lines</title>
+<title>2026-03-22: +25984 / -10683 lines</title>
 </rect>
 <rect x="207" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-03-22: +20087 / -9594 lines</title>
+<title>2026-03-22: +25984 / -10683 lines</title>
 </rect>
 <rect x="220" y="115" width="7" height="1" rx="2" fill="#1a7f37">
 <title>2026-03-29: +25542 / -11124 lines</title>
@@ -98,232 +98,238 @@
 <title>2026-03-29: +25542 / -11124 lines</title>
 </rect>
 <rect x="233" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-04-05: +15765 / -4232 lines</title>
+<title>2026-04-05: +28443 / -4464 lines</title>
 </rect>
 <rect x="233" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-04-05: +15765 / -4232 lines</title>
+<title>2026-04-05: +28443 / -4464 lines</title>
 </rect>
-<rect x="246" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-04-12: +25317 / -3226 lines</title>
+<rect x="246" y="110" width="7" height="6" rx="2" fill="#1a7f37">
+<title>2026-04-12: +147498 / -28265 lines</title>
 </rect>
 <rect x="246" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-04-12: +25317 / -3226 lines</title>
+<title>2026-04-12: +147498 / -28265 lines</title>
 </rect>
-<rect x="259" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-04-19: +28021 / -3205 lines</title>
+<rect x="259" y="113" width="7" height="3" rx="2" fill="#1a7f37">
+<title>2026-04-19: +63188 / -4229 lines</title>
 </rect>
 <rect x="259" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-04-19: +28021 / -3205 lines</title>
+<title>2026-04-19: +63188 / -4229 lines</title>
 </rect>
 <rect x="272" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-04-26: +6969 / -628 lines</title>
+<title>2026-04-26: +8566 / -890 lines</title>
 </rect>
 <rect x="272" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-04-26: +6969 / -628 lines</title>
+<title>2026-04-26: +8566 / -890 lines</title>
 </rect>
-<rect x="285" y="114" width="7" height="2" rx="2" fill="#1a7f37">
-<title>2026-05-03: +37048 / -2813 lines</title>
+<rect x="285" y="113" width="7" height="3" rx="2" fill="#1a7f37">
+<title>2026-05-03: +76905 / -9430 lines</title>
 </rect>
 <rect x="285" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-05-03: +37048 / -2813 lines</title>
+<title>2026-05-03: +76905 / -9430 lines</title>
 </rect>
-<rect x="298" y="107" width="7" height="9" rx="2" fill="#1a7f37">
-<title>2026-05-10: +186927 / -32256 lines</title>
+<rect x="298" y="104" width="7" height="12" rx="2" fill="#1a7f37">
+<title>2026-05-10: +271225 / -43317 lines</title>
 </rect>
 <rect x="298" y="116" width="7" height="2" rx="2" fill="#cf222e">
-<title>2026-05-10: +186927 / -32256 lines</title>
+<title>2026-05-10: +271225 / -43317 lines</title>
 </rect>
-<rect x="311" y="108" width="7" height="8" rx="2" fill="#1a7f37">
-<title>2026-05-17: +169540 / -76207 lines</title>
+<rect x="311" y="107" width="7" height="9" rx="2" fill="#1a7f37">
+<title>2026-05-17: +213525 / -79697 lines</title>
 </rect>
 <rect x="311" y="116" width="7" height="4" rx="2" fill="#cf222e">
-<title>2026-05-17: +169540 / -76207 lines</title>
+<title>2026-05-17: +213525 / -79697 lines</title>
 </rect>
-<rect x="324" y="107" width="7" height="9" rx="2" fill="#1a7f37">
-<title>2026-05-24: +197009 / -19515 lines</title>
+<rect x="324" y="104" width="7" height="12" rx="2" fill="#1a7f37">
+<title>2026-05-24: +271264 / -29237 lines</title>
 </rect>
 <rect x="324" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-05-24: +197009 / -19515 lines</title>
+<title>2026-05-24: +271264 / -29237 lines</title>
 </rect>
 <rect x="337" y="88" width="7" height="28" rx="2" fill="#1a7f37">
-<title>2026-05-31: +593687 / -44518 lines</title>
+<title>2026-05-31: +668300 / -53537 lines</title>
 </rect>
 <rect x="337" y="116" width="7" height="2" rx="2" fill="#cf222e">
-<title>2026-05-31: +593687 / -44518 lines</title>
+<title>2026-05-31: +668300 / -53537 lines</title>
 </rect>
-<rect x="350" y="98" width="7" height="18" rx="2" fill="#1a7f37">
-<title>2026-06-07: +388198 / -31630 lines</title>
+<rect x="350" y="87" width="7" height="29" rx="2" fill="#1a7f37">
+<title>2026-06-07: +688839 / -54968 lines</title>
 </rect>
 <rect x="350" y="116" width="7" height="2" rx="2" fill="#cf222e">
-<title>2026-06-07: +388198 / -31630 lines</title>
+<title>2026-06-07: +688839 / -54968 lines</title>
 </rect>
-<rect x="363" y="88" width="7" height="28" rx="2" fill="#1a7f37">
-<title>2026-06-14: +588305 / -27292 lines</title>
+<rect x="363" y="83" width="7" height="33" rx="2" fill="#1a7f37">
+<title>2026-06-14: +777481 / -53383 lines</title>
 </rect>
-<rect x="363" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-06-14: +588305 / -27292 lines</title>
+<rect x="363" y="116" width="7" height="2" rx="2" fill="#cf222e">
+<title>2026-06-14: +777481 / -53383 lines</title>
 </rect>
-<rect x="376" y="106" width="7" height="10" rx="2" fill="#1a7f37">
-<title>2026-06-21: +212745 / -11704 lines</title>
+<rect x="376" y="97" width="7" height="19" rx="2" fill="#1a7f37">
+<title>2026-06-21: +438355 / -18710 lines</title>
 </rect>
 <rect x="376" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-06-21: +212745 / -11704 lines</title>
+<title>2026-06-21: +438355 / -18710 lines</title>
 </rect>
-<rect x="389" y="110" width="7" height="6" rx="2" fill="#1a7f37">
-<title>2026-06-28: +136381 / -6868 lines</title>
+<rect x="389" y="93" width="7" height="23" rx="2" fill="#1a7f37">
+<title>2026-06-28: +551357 / -33269 lines</title>
 </rect>
-<rect x="389" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-06-28: +136381 / -6868 lines</title>
+<rect x="389" y="116" width="7" height="2" rx="2" fill="#cf222e">
+<title>2026-06-28: +551357 / -33269 lines</title>
 </rect>
-<rect x="402" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-07-05: +13804 / -2202 lines</title>
+<rect x="402" y="107" width="7" height="9" rx="2" fill="#1a7f37">
+<title>2026-07-05: +211418 / -18865 lines</title>
 </rect>
 <rect x="402" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-07-05: +13804 / -2202 lines</title>
+<title>2026-07-05: +211418 / -18865 lines</title>
 </rect>
-<rect x="415" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-07-12: +14430 / -1271 lines</title>
+<rect x="415" y="105" width="7" height="11" rx="2" fill="#1a7f37">
+<title>2026-07-12: +250735 / -14430 lines</title>
 </rect>
 <rect x="415" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-07-12: +14430 / -1271 lines</title>
+<title>2026-07-12: +250735 / -14430 lines</title>
 </rect>
-<rect x="428" y="113" width="7" height="3" rx="2" fill="#1a7f37">
-<title>2026-07-19: +70491 / -3459 lines</title>
+<rect x="428" y="106" width="7" height="10" rx="2" fill="#1a7f37">
+<title>2026-07-19: +232845 / -19824 lines</title>
 </rect>
 <rect x="428" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-07-19: +70491 / -3459 lines</title>
+<title>2026-07-19: +232845 / -19824 lines</title>
 </rect>
-<rect x="441" y="113" width="7" height="3" rx="2" fill="#1a7f37">
-<title>2026-07-26: +57908 / -10854 lines</title>
+<rect x="441" y="102" width="7" height="14" rx="2" fill="#1a7f37">
+<title>2026-07-26: +323939 / -45152 lines</title>
 </rect>
-<rect x="441" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-07-26: +57908 / -10854 lines</title>
+<rect x="441" y="116" width="7" height="2" rx="2" fill="#cf222e">
+<title>2026-07-26: +323939 / -45152 lines</title>
 </rect>
-<rect x="454" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-08-02: +7974 / -733 lines</title>
+<rect x="454" y="109" width="7" height="7" rx="2" fill="#1a7f37">
+<title>2026-08-02: +158629 / -19218 lines</title>
 </rect>
 <rect x="454" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-08-02: +7974 / -733 lines</title>
+<title>2026-08-02: +158629 / -19218 lines</title>
 </rect>
-<rect x="467" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-08-09: +8616 / -1050 lines</title>
+<rect x="467" y="113" width="7" height="3" rx="2" fill="#1a7f37">
+<title>2026-08-09: +62642 / -44655 lines</title>
 </rect>
-<rect x="467" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-08-09: +8616 / -1050 lines</title>
+<rect x="467" y="116" width="7" height="2" rx="2" fill="#cf222e">
+<title>2026-08-09: +62642 / -44655 lines</title>
 </rect>
-<rect x="480" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-08-16: +5329 / -1986 lines</title>
+<rect x="480" y="113" width="7" height="3" rx="2" fill="#1a7f37">
+<title>2026-08-16: +70564 / -14431 lines</title>
 </rect>
 <rect x="480" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-08-16: +5329 / -1986 lines</title>
+<title>2026-08-16: +70564 / -14431 lines</title>
 </rect>
-<rect x="506" y="114" width="7" height="2" rx="2" fill="#1a7f37">
-<title>2026-08-30: +33335 / -7639 lines</title>
+<rect x="493" y="114" width="7" height="2" rx="2" fill="#1a7f37">
+<title>2026-08-23: +39155 / -4397 lines</title>
+</rect>
+<rect x="493" y="116" width="7" height="1" rx="2" fill="#cf222e">
+<title>2026-08-23: +39155 / -4397 lines</title>
+</rect>
+<rect x="506" y="110" width="7" height="6" rx="2" fill="#1a7f37">
+<title>2026-08-30: +131099 / -18050 lines</title>
 </rect>
 <rect x="506" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-08-30: +33335 / -7639 lines</title>
+<title>2026-08-30: +131099 / -18050 lines</title>
 </rect>
 <rect x="519" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-09-06: +949 / -575 lines</title>
+<title>2026-09-06: +28836 / -5204 lines</title>
 </rect>
 <rect x="519" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-09-06: +949 / -575 lines</title>
+<title>2026-09-06: +28836 / -5204 lines</title>
 </rect>
-<rect x="532" y="112" width="7" height="4" rx="2" fill="#1a7f37">
-<title>2026-09-13: +80332 / -264 lines</title>
+<rect x="532" y="111" width="7" height="5" rx="2" fill="#1a7f37">
+<title>2026-09-13: +124004 / -11161 lines</title>
 </rect>
 <rect x="532" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-09-13: +80332 / -264 lines</title>
+<title>2026-09-13: +124004 / -11161 lines</title>
 </rect>
-<rect x="545" y="103" width="7" height="13" rx="2" fill="#1a7f37">
-<title>2026-09-20: +284892 / -20217 lines</title>
+<rect x="545" y="102" width="7" height="14" rx="2" fill="#1a7f37">
+<title>2026-09-20: +332441 / -28083 lines</title>
 </rect>
 <rect x="545" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-09-20: +284892 / -20217 lines</title>
+<title>2026-09-20: +332441 / -28083 lines</title>
 </rect>
-<rect x="558" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-09-27: +27402 / -1087 lines</title>
+<rect x="558" y="114" width="7" height="2" rx="2" fill="#1a7f37">
+<title>2026-09-27: +50036 / -24509 lines</title>
 </rect>
 <rect x="558" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-09-27: +27402 / -1087 lines</title>
+<title>2026-09-27: +50036 / -24509 lines</title>
 </rect>
-<rect x="571" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-10-04: +16510 / -30460 lines</title>
+<rect x="571" y="114" width="7" height="2" rx="2" fill="#1a7f37">
+<title>2026-10-04: +39788 / -34675 lines</title>
 </rect>
 <rect x="571" y="116" width="7" height="2" rx="2" fill="#cf222e">
-<title>2026-10-04: +16510 / -30460 lines</title>
+<title>2026-10-04: +39788 / -34675 lines</title>
 </rect>
-<rect x="584" y="108" width="7" height="8" rx="2" fill="#1a7f37">
-<title>2026-10-11: +165433 / -11900 lines</title>
+<rect x="584" y="94" width="7" height="22" rx="2" fill="#1a7f37">
+<title>2026-10-11: +512734 / -44135 lines</title>
 </rect>
-<rect x="584" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-10-11: +165433 / -11900 lines</title>
+<rect x="584" y="116" width="7" height="2" rx="2" fill="#cf222e">
+<title>2026-10-11: +512734 / -44135 lines</title>
 </rect>
-<rect x="597" y="107" width="7" height="9" rx="2" fill="#1a7f37">
-<title>2026-10-18: +193221 / -12294 lines</title>
+<rect x="597" y="102" width="7" height="14" rx="2" fill="#1a7f37">
+<title>2026-10-18: +318173 / -22349 lines</title>
 </rect>
 <rect x="597" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-10-18: +193221 / -12294 lines</title>
+<title>2026-10-18: +318173 / -22349 lines</title>
 </rect>
-<rect x="610" y="105" width="7" height="11" rx="2" fill="#1a7f37">
-<title>2026-10-25: +237001 / -36608 lines</title>
+<rect x="610" y="97" width="7" height="19" rx="2" fill="#1a7f37">
+<title>2026-10-25: +450786 / -92192 lines</title>
 </rect>
-<rect x="610" y="116" width="7" height="2" rx="2" fill="#cf222e">
-<title>2026-10-25: +237001 / -36608 lines</title>
+<rect x="610" y="116" width="7" height="4" rx="2" fill="#cf222e">
+<title>2026-10-25: +450786 / -92192 lines</title>
 </rect>
-<rect x="623" y="103" width="7" height="13" rx="2" fill="#1a7f37">
-<title>2026-11-01: +269502 / -34571 lines</title>
+<rect x="623" y="100" width="7" height="16" rx="2" fill="#1a7f37">
+<title>2026-11-01: +374977 / -48406 lines</title>
 </rect>
 <rect x="623" y="116" width="7" height="2" rx="2" fill="#cf222e">
-<title>2026-11-01: +269502 / -34571 lines</title>
+<title>2026-11-01: +374977 / -48406 lines</title>
 </rect>
-<rect x="636" y="103" width="7" height="13" rx="2" fill="#1a7f37">
-<title>2026-11-08: +281063 / -139053 lines</title>
+<rect x="636" y="99" width="7" height="17" rx="2" fill="#1a7f37">
+<title>2026-11-08: +410088 / -171266 lines</title>
 </rect>
-<rect x="636" y="116" width="7" height="7" rx="2" fill="#cf222e">
-<title>2026-11-08: +281063 / -139053 lines</title>
+<rect x="636" y="116" width="7" height="8" rx="2" fill="#cf222e">
+<title>2026-11-08: +410088 / -171266 lines</title>
 </rect>
-<rect x="649" y="101" width="7" height="15" rx="2" fill="#1a7f37">
-<title>2026-11-15: +311407 / -30001 lines</title>
+<rect x="649" y="95" width="7" height="21" rx="2" fill="#1a7f37">
+<title>2026-11-15: +488582 / -43476 lines</title>
 </rect>
 <rect x="649" y="116" width="7" height="2" rx="2" fill="#cf222e">
-<title>2026-11-15: +311407 / -30001 lines</title>
+<title>2026-11-15: +488582 / -43476 lines</title>
 </rect>
-<rect x="662" y="107" width="7" height="9" rx="2" fill="#1a7f37">
-<title>2026-11-22: +189123 / -14003 lines</title>
+<rect x="662" y="90" width="7" height="26" rx="2" fill="#1a7f37">
+<title>2026-11-22: +600082 / -136776 lines</title>
 </rect>
-<rect x="662" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-11-22: +189123 / -14003 lines</title>
+<rect x="662" y="116" width="7" height="6" rx="2" fill="#cf222e">
+<title>2026-11-22: +600082 / -136776 lines</title>
 </rect>
-<rect x="675" y="104" width="7" height="12" rx="2" fill="#1a7f37">
-<title>2026-11-29: +252073 / -36355 lines</title>
+<rect x="675" y="98" width="7" height="18" rx="2" fill="#1a7f37">
+<title>2026-11-29: +430501 / -56862 lines</title>
 </rect>
-<rect x="675" y="116" width="7" height="2" rx="2" fill="#cf222e">
-<title>2026-11-29: +252073 / -36355 lines</title>
+<rect x="675" y="116" width="7" height="3" rx="2" fill="#cf222e">
+<title>2026-11-29: +430501 / -56862 lines</title>
 </rect>
-<rect x="688" y="97" width="7" height="19" rx="2" fill="#1a7f37">
-<title>2026-12-06: +398192 / -92248 lines</title>
+<rect x="688" y="92" width="7" height="24" rx="2" fill="#1a7f37">
+<title>2026-12-06: +569965 / -115111 lines</title>
 </rect>
 <rect x="688" y="116" width="7" height="5" rx="2" fill="#cf222e">
-<title>2026-12-06: +398192 / -92248 lines</title>
+<title>2026-12-06: +569965 / -115111 lines</title>
 </rect>
-<rect x="701" y="88" width="7" height="28" rx="2" fill="#1a7f37">
-<title>2026-12-13: +588705 / -72344 lines</title>
+<rect x="701" y="79" width="7" height="37" rx="2" fill="#1a7f37">
+<title>2026-12-13: +869327 / -102359 lines</title>
 </rect>
-<rect x="701" y="116" width="7" height="4" rx="2" fill="#cf222e">
-<title>2026-12-13: +588705 / -72344 lines</title>
+<rect x="701" y="116" width="7" height="5" rx="2" fill="#cf222e">
+<title>2026-12-13: +869327 / -102359 lines</title>
 </rect>
 <rect x="714" y="56" width="7" height="60" rx="2" fill="#1a7f37">
-<title>2026-12-20: +1276093 / -179681 lines</title>
+<title>2026-12-20: +1408951 / -309656 lines</title>
 </rect>
-<rect x="714" y="116" width="7" height="9" rx="2" fill="#cf222e">
-<title>2026-12-20: +1276093 / -179681 lines</title>
+<rect x="714" y="116" width="7" height="14" rx="2" fill="#cf222e">
+<title>2026-12-20: +1408951 / -309656 lines</title>
 </rect>
 <rect x="727" y="103" width="7" height="13" rx="2" fill="#1a7f37">
-<title>2026-12-27: +266899 / -53703 lines</title>
+<title>2026-12-27: +306897 / -62370 lines</title>
 </rect>
 <rect x="727" y="116" width="7" height="3" rx="2" fill="#cf222e">
-<title>2026-12-27: +266899 / -53703 lines</title>
+<title>2026-12-27: +306897 / -62370 lines</title>
 </rect>
 <text x="67.5" y="214" fill="#57606a" font-size="10" text-anchor="middle">Jan</text>
 <text x="119.5" y="214" fill="#57606a" font-size="10" text-anchor="middle">Feb</text>
