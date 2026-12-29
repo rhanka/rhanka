@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:40:19.106Z",
+  "generatedAt": "2026-12-29T22:12:07.072Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -235,11 +235,11 @@
     },
     {
       "weekStart": "2026-10-18T00:00:00.000Z",
-      "count": 1310
+      "count": 1623
     },
     {
       "weekStart": "2026-10-25T00:00:00.000Z",
-      "count": 3147
+      "count": 4834
     },
     {
       "weekStart": "2026-11-01T00:00:00.000Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 2664
+      "count": 2667
     }
   ],
   "weeklyLines": [
@@ -527,15 +527,15 @@
     },
     {
       "weekStart": "2026-10-18T00:00:00.000Z",
-      "additions": 193221,
-      "deletions": 12294,
-      "net": 180927
+      "additions": 224269,
+      "deletions": 15601,
+      "net": 208668
     },
     {
       "weekStart": "2026-10-25T00:00:00.000Z",
-      "additions": 259334,
-      "deletions": 57896,
-      "net": 201438
+      "additions": 332660,
+      "deletions": 71801,
+      "net": 260859
     },
     {
       "weekStart": "2026-11-01T00:00:00.000Z",
@@ -841,15 +841,15 @@
     },
     {
       "weekStart": "2026-10-18T00:00:00.000Z",
-      "additions": 2177962,
-      "deletions": 51950,
-      "net": 2126012
+      "additions": 2323408,
+      "deletions": 60144,
+      "net": 2263264
     },
     {
       "weekStart": "2026-10-25T00:00:00.000Z",
-      "additions": 329241,
-      "deletions": 78885,
-      "net": 250356
+      "additions": 423667,
+      "deletions": 105071,
+      "net": 318596
     },
     {
       "weekStart": "2026-11-01T00:00:00.000Z",
@@ -921,14 +921,14 @@
     },
     {
       "repo": "rhanka/stp-games",
-      "lastActivityAt": "2026-12-29T17:17:48Z",
-      "commits5w": 2225,
+      "lastActivityAt": "2026-12-29T21:56:31Z",
+      "commits5w": 2226,
       "lines5w": 521199
     },
     {
       "repo": "rhanka/bash",
-      "lastActivityAt": "2026-12-29T21:34:54Z",
-      "commits5w": 7958,
+      "lastActivityAt": "2026-12-29T22:07:54Z",
+      "commits5w": 7959,
       "lines5w": 316470
     },
     {
@@ -953,14 +953,14 @@
     },
     {
       "repo": "rhanka/stp-games",
-      "lastActivityAt": "2026-12-29T17:17:48Z",
-      "commits5w": 2225,
+      "lastActivityAt": "2026-12-29T21:56:31Z",
+      "commits5w": 2226,
       "lines5w": 521199
     },
     {
       "repo": "rhanka/bash",
-      "lastActivityAt": "2026-12-29T21:34:54Z",
-      "commits5w": 7958,
+      "lastActivityAt": "2026-12-29T22:07:54Z",
+      "commits5w": 7959,
       "lines5w": 316470
     },
     {
