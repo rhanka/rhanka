@@ -247,23 +247,23 @@
 <rect x="558" y="116" width="7" height="1" rx="2" fill="#cf222e">
 <title>2026-09-27: +33801 / -1573 lines</title>
 </rect>
-<rect x="571" y="115" width="7" height="1" rx="2" fill="#1a7f37">
-<title>2026-10-04: +24242 / -31590 lines</title>
+<rect x="571" y="114" width="7" height="2" rx="2" fill="#1a7f37">
+<title>2026-10-04: +37269 / -33525 lines</title>
 </rect>
-<rect x="571" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-10-04: +24242 / -31590 lines</title>
+<rect x="571" y="116" width="7" height="2" rx="2" fill="#cf222e">
+<title>2026-10-04: +37269 / -33525 lines</title>
 </rect>
-<rect x="584" y="104" width="7" height="12" rx="2" fill="#1a7f37">
-<title>2026-10-11: +272128 / -23378 lines</title>
+<rect x="584" y="90" width="7" height="26" rx="2" fill="#1a7f37">
+<title>2026-10-11: +619429 / -55613 lines</title>
 </rect>
-<rect x="584" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-10-11: +272128 / -23378 lines</title>
+<rect x="584" y="116" width="7" height="3" rx="2" fill="#cf222e">
+<title>2026-10-11: +619429 / -55613 lines</title>
 </rect>
-<rect x="597" y="103" width="7" height="13" rx="2" fill="#1a7f37">
-<title>2026-10-18: +294437 / -22333 lines</title>
+<rect x="597" y="100" width="7" height="16" rx="2" fill="#1a7f37">
+<title>2026-10-18: +372559 / -29030 lines</title>
 </rect>
 <rect x="597" y="116" width="7" height="1" rx="2" fill="#cf222e">
-<title>2026-10-18: +294437 / -22333 lines</title>
+<title>2026-10-18: +372559 / -29030 lines</title>
 </rect>
 <rect x="610" y="93" width="7" height="23" rx="2" fill="#1a7f37">
 <title>2026-10-25: +546428 / -127368 lines</title>
@@ -320,10 +320,10 @@
 <title>2026-12-20: +1409120 / -309758 lines</title>
 </rect>
 <rect x="727" y="100" width="7" height="16" rx="2" fill="#1a7f37">
-<title>2026-12-27: +370782 / -90177 lines</title>
+<title>2026-12-27: +371011 / -90210 lines</title>
 </rect>
 <rect x="727" y="116" width="7" height="4" rx="2" fill="#cf222e">
-<title>2026-12-27: +370782 / -90177 lines</title>
+<title>2026-12-27: +371011 / -90210 lines</title>
 </rect>
 <text x="67.5" y="214" fill="#57606a" font-size="10" text-anchor="middle">Jan</text>
 <text x="119.5" y="214" fill="#57606a" font-size="10" text-anchor="middle">Feb</text>
