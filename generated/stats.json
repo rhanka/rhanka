@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:41:24.215Z",
+  "generatedAt": "2026-12-30T23:12:18.383Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 3876
+      "count": 3880
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 409805,
+      "additions": 409917,
       "deletions": 99516,
-      "net": 310289
+      "net": 310401
     }
   ],
   "weeklyLinesRaw": [
@@ -901,9 +901,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 726286,
-      "deletions": 1055489,
-      "net": -329203
+      "additions": 726405,
+      "deletions": 1055496,
+      "net": -329091
     }
   ],
   "topReposLast5Weeks": [
