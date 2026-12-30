@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:16:13.401Z",
+  "generatedAt": "2026-12-30T04:39:40.444Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -159,19 +159,19 @@
     },
     {
       "weekStart": "2026-06-07T00:00:00.000Z",
-      "count": 1501
+      "count": 1986
     },
     {
       "weekStart": "2026-06-14T00:00:00.000Z",
-      "count": 942
+      "count": 1299
     },
     {
       "weekStart": "2026-06-21T00:00:00.000Z",
-      "count": 907
+      "count": 1235
     },
     {
       "weekStart": "2026-06-28T00:00:00.000Z",
-      "count": 582
+      "count": 869
     },
     {
       "weekStart": "2026-07-05T00:00:00.000Z",
@@ -413,27 +413,27 @@
     },
     {
       "weekStart": "2026-06-07T00:00:00.000Z",
-      "additions": 401786,
-      "deletions": 33133,
-      "net": 368653
+      "additions": 513015,
+      "deletions": 40145,
+      "net": 472870
     },
     {
       "weekStart": "2026-06-14T00:00:00.000Z",
-      "additions": 594456,
-      "deletions": 28631,
-      "net": 565825
+      "additions": 680345,
+      "deletions": 42551,
+      "net": 637794
     },
     {
       "weekStart": "2026-06-21T00:00:00.000Z",
-      "additions": 227442,
-      "deletions": 12648,
-      "net": 214794
+      "additions": 331586,
+      "deletions": 17007,
+      "net": 314579
     },
     {
       "weekStart": "2026-06-28T00:00:00.000Z",
-      "additions": 216286,
-      "deletions": 14903,
-      "net": 201383
+      "additions": 317428,
+      "deletions": 21721,
+      "net": 295707
     },
     {
       "weekStart": "2026-07-05T00:00:00.000Z",
@@ -727,27 +727,27 @@
     },
     {
       "weekStart": "2026-06-07T00:00:00.000Z",
-      "additions": 462084,
-      "deletions": 45785,
-      "net": 416299
+      "additions": 741182,
+      "deletions": 126163,
+      "net": 615019
     },
     {
       "weekStart": "2026-06-14T00:00:00.000Z",
-      "additions": 911974,
-      "deletions": 54346,
-      "net": 857628
+      "additions": 1840040,
+      "deletions": 541664,
+      "net": 1298376
     },
     {
       "weekStart": "2026-06-21T00:00:00.000Z",
-      "additions": 390419,
-      "deletions": 37914,
-      "net": 352505
+      "additions": 827051,
+      "deletions": 206100,
+      "net": 620951
     },
     {
       "weekStart": "2026-06-28T00:00:00.000Z",
-      "additions": 304710,
-      "deletions": 30391,
-      "net": 274319
+      "additions": 485200,
+      "deletions": 43130,
+      "net": 442070
     },
     {
       "weekStart": "2026-07-05T00:00:00.000Z",
