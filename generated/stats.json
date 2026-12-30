@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:40:55.260Z",
+  "generatedAt": "2026-12-30T02:17:10.307Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -235,11 +235,11 @@
     },
     {
       "weekStart": "2026-10-18T00:00:00.000Z",
-      "count": 2221
+      "count": 2911
     },
     {
       "weekStart": "2026-10-25T00:00:00.000Z",
-      "count": 5196
+      "count": 6504
     },
     {
       "weekStart": "2026-11-01T00:00:00.000Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 3299
+      "count": 3302
     }
   ],
   "weeklyLines": [
@@ -527,15 +527,15 @@
     },
     {
       "weekStart": "2026-10-18T00:00:00.000Z",
-      "additions": 247607,
-      "deletions": 18975,
-      "net": 228632
+      "additions": 294437,
+      "deletions": 22333,
+      "net": 272104
     },
     {
       "weekStart": "2026-10-25T00:00:00.000Z",
-      "additions": 392079,
-      "deletions": 114498,
-      "net": 277581
+      "additions": 546428,
+      "deletions": 127368,
+      "net": 419060
     },
     {
       "weekStart": "2026-11-01T00:00:00.000Z",
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 370582,
-      "deletions": 90156,
-      "net": 280426
+      "additions": 370782,
+      "deletions": 90177,
+      "net": 280605
     }
   ],
   "weeklyLinesRaw": [
@@ -841,15 +841,15 @@
     },
     {
       "weekStart": "2026-10-18T00:00:00.000Z",
-      "additions": 2461402,
-      "deletions": 71366,
-      "net": 2390036
+      "additions": 2513131,
+      "deletions": 75748,
+      "net": 2437383
     },
     {
       "weekStart": "2026-10-25T00:00:00.000Z",
-      "additions": 516346,
-      "deletions": 154153,
-      "net": 362193
+      "additions": 746397,
+      "deletions": 172727,
+      "net": 573670
     },
     {
       "weekStart": "2026-11-01T00:00:00.000Z",
@@ -901,9 +901,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 543628,
-      "deletions": 989929,
-      "net": -446301
+      "additions": 543837,
+      "deletions": 989958,
+      "net": -446121
     }
   ],
   "topReposLast5Weeks": [
