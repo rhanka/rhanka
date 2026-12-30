@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:12:36.245Z",
+  "generatedAt": "2026-12-30T19:44:01.356Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 3582
+      "count": 3588
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 396607,
-      "deletions": 96643,
-      "net": 299964
+      "additions": 396936,
+      "deletions": 96791,
+      "net": 300145
     }
   ],
   "weeklyLinesRaw": [
@@ -901,9 +901,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 712027,
-      "deletions": 1052060,
-      "net": -340033
+      "additions": 712356,
+      "deletions": 1052208,
+      "net": -339852
     }
   ],
   "topReposLast5Weeks": [
@@ -933,9 +933,9 @@
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2026-12-30T14:28:26Z",
-      "commits5w": 420,
-      "lines5w": 337352
+      "lastActivityAt": "2026-12-30T19:23:54Z",
+      "commits5w": 421,
+      "lines5w": 337807
     }
   ],
   "topReposLast4Weeks": [
@@ -965,9 +965,9 @@
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2026-12-30T14:28:26Z",
-      "commits5w": 420,
-      "lines5w": 337352
+      "lastActivityAt": "2026-12-30T19:23:54Z",
+      "commits5w": 421,
+      "lines5w": 337807
     }
   ]
 }
