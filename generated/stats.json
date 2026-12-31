@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:39:32.621Z",
+  "generatedAt": "2026-12-31T22:13:18.835Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 4711
+      "count": 4780
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 480632,
-      "deletions": 117379,
-      "net": 363253
+      "additions": 490820,
+      "deletions": 118357,
+      "net": 372463
     }
   ],
   "weeklyLinesRaw": [
@@ -901,29 +901,29 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 839430,
-      "deletions": 1104789,
-      "net": -265359
+      "additions": 883723,
+      "deletions": 1131472,
+      "net": -247749
     }
   ],
   "topReposLast5Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-31T19:36:31Z",
-      "commits5w": 13678,
-      "lines5w": 1516271
+      "lastActivityAt": "2026-12-31T21:48:56Z",
+      "commits5w": 13681,
+      "lines5w": 1516363
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-31T20:43:52Z",
-      "commits5w": 3111,
-      "lines5w": 789011
+      "lastActivityAt": "2026-12-31T22:09:14Z",
+      "commits5w": 3174,
+      "lines5w": 800011
     },
     {
       "repo": "stp-platform/stp-games",
-      "lastActivityAt": "2026-12-31T20:28:09Z",
-      "commits5w": 2682,
-      "lines5w": 591468
+      "lastActivityAt": "2026-12-31T22:10:20Z",
+      "commits5w": 2685,
+      "lines5w": 591542
     },
     {
       "repo": "rhanka/h2a",
@@ -941,21 +941,21 @@
   "topReposLast4Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-31T19:36:31Z",
-      "commits5w": 13678,
-      "lines5w": 1516271
+      "lastActivityAt": "2026-12-31T21:48:56Z",
+      "commits5w": 13681,
+      "lines5w": 1516363
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-31T20:43:52Z",
-      "commits5w": 3111,
-      "lines5w": 789011
+      "lastActivityAt": "2026-12-31T22:09:14Z",
+      "commits5w": 3174,
+      "lines5w": 800011
     },
     {
       "repo": "stp-platform/stp-games",
-      "lastActivityAt": "2026-12-31T20:28:09Z",
-      "commits5w": 2682,
-      "lines5w": 591468
+      "lastActivityAt": "2026-12-31T22:10:20Z",
+      "commits5w": 2685,
+      "lines5w": 591542
     },
     {
       "repo": "rhanka/h2a",
