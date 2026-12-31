@@ -20,7 +20,7 @@
 │ 6 décembre  │ 7 166 ↑↑ │   +657 526 / −129 324 │   +528 202 │
 │ 13 décembre │ 8 843 ↑↑ │ +1 021 629 / −113 734 │   +907 895 │
 │ 20 décembre │ 9 895 ↑↑ │ +1 409 123 / −309 760 │ +1 099 363 │
-│ 27 décembre │ 4 704 ↓↓ │   +480 122 / −117 301 │   +362 821 │
+│ 27 décembre │ 4 711 ↓↓ │   +480 632 / −117 379 │   +363 253 │
 └─────────────┴──────────┴───────────────────────┴────────────┘
 
 🏆 Top 5 repos (5 sem glissantes) — par lignes modifiées
@@ -29,7 +29,7 @@
 │ # │ Repo                           │ Lignes 5s │ Commits 5s │ Dernière activité │
 ├───┼────────────────────────────────┼───────────┼────────────┼───────────────────┤
 │ 1 │ rhanka/sentropic               │ 1 516 271 │     13 678 │ 31 décembre 19:36 │
-│ 2 │ rhanka/sent-tech-design-system │   788 423 │      3 104 │ 31 décembre 15:57 │
+│ 2 │ rhanka/sent-tech-design-system │   789 011 │      3 111 │ 31 décembre 20:43 │
 │ 3 │ stp-platform/stp-games         │   591 468 │      2 682 │ 31 décembre 20:28 │
 │ 4 │ rhanka/h2a                     │   497 377 │      3 062 │ 31 décembre 04:08 │
 │ 5 │ rhanka/engram                  │   344 420 │        423 │ 31 décembre 03:23 │
