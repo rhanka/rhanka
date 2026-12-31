@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:30:35.587Z",
+  "generatedAt": "2026-12-31T00:57:39.383Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 3945
+      "count": 4001
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 413912,
-      "deletions": 100377,
-      "net": 313535
+      "additions": 421844,
+      "deletions": 100789,
+      "net": 321055
     }
   ],
   "weeklyLinesRaw": [
@@ -901,9 +901,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 731549,
-      "deletions": 1056651,
-      "net": -325102
+      "additions": 747610,
+      "deletions": 1062986,
+      "net": -315376
     }
   ],
   "topReposLast5Weeks": [
@@ -915,9 +915,9 @@
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-30T19:05:55Z",
-      "commits5w": 2998,
-      "lines5w": 776545
+      "lastActivityAt": "2026-12-31T00:41:42Z",
+      "commits5w": 3053,
+      "lines5w": 779137
     },
     {
       "repo": "rhanka/stp-games",
@@ -933,9 +933,9 @@
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2026-12-30T19:23:54Z",
-      "commits5w": 421,
-      "lines5w": 337807
+      "lastActivityAt": "2026-12-31T00:53:18Z",
+      "commits5w": 422,
+      "lines5w": 343559
     }
   ],
   "topReposLast4Weeks": [
@@ -947,9 +947,9 @@
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-30T19:05:55Z",
-      "commits5w": 2998,
-      "lines5w": 776545
+      "lastActivityAt": "2026-12-31T00:41:42Z",
+      "commits5w": 3053,
+      "lines5w": 779137
     },
     {
       "repo": "rhanka/stp-games",
@@ -965,9 +965,9 @@
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2026-12-30T19:23:54Z",
-      "commits5w": 421,
-      "lines5w": 337807
+      "lastActivityAt": "2026-12-31T00:53:18Z",
+      "commits5w": 422,
+      "lines5w": 343559
     }
   ]
 }
