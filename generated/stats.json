@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:39:30.109Z",
+  "generatedAt": "2026-12-31T16:15:10.574Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 4582
+      "count": 4630
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 470895,
-      "deletions": 115674,
-      "net": 355221
+      "additions": 475354,
+      "deletions": 116540,
+      "net": 358814
     }
   ],
   "weeklyLinesRaw": [
@@ -901,9 +901,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 805805,
-      "deletions": 1082113,
-      "net": -276308
+      "additions": 829338,
+      "deletions": 1099265,
+      "net": -269927
     }
   ],
   "topReposLast5Weeks": [
@@ -915,9 +915,9 @@
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-31T13:44:03Z",
-      "commits5w": 3079,
-      "lines5w": 785971
+      "lastActivityAt": "2026-12-31T15:57:28Z",
+      "commits5w": 3104,
+      "lines5w": 788423
     },
     {
       "repo": "rhanka/stp-games",
@@ -947,9 +947,9 @@
     },
     {
       "repo": "rhanka/sent-tech-design-system",
-      "lastActivityAt": "2026-12-31T13:44:03Z",
-      "commits5w": 3079,
-      "lines5w": 785971
+      "lastActivityAt": "2026-12-31T15:57:28Z",
+      "commits5w": 3104,
+      "lines5w": 788423
     },
     {
       "repo": "rhanka/stp-games",
