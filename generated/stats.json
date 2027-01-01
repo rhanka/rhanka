@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:54:03.526Z",
+  "generatedAt": "2027-01-01T01:16:33.550Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 4860
+      "count": 4868
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 499509,
-      "deletions": 119819,
-      "net": 379690
+      "additions": 500561,
+      "deletions": 119988,
+      "net": 380573
     }
   ],
   "weeklyLinesRaw": [
@@ -901,9 +901,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 892706,
-      "deletions": 1133054,
-      "net": -240348
+      "additions": 893782,
+      "deletions": 1133238,
+      "net": -239456
     }
   ],
   "topReposLast5Weeks": [
@@ -921,9 +921,9 @@
     },
     {
       "repo": "stp-platform/stp-games",
-      "lastActivityAt": "2027-01-01T00:34:11Z",
-      "commits5w": 2710,
-      "lines5w": 595372
+      "lastActivityAt": "2027-01-01T01:10:44Z",
+      "commits5w": 2718,
+      "lines5w": 596593
     },
     {
       "repo": "rhanka/h2a",
@@ -953,9 +953,9 @@
     },
     {
       "repo": "stp-platform/stp-games",
-      "lastActivityAt": "2027-01-01T00:34:11Z",
-      "commits5w": 2710,
-      "lines5w": 595372
+      "lastActivityAt": "2027-01-01T01:10:44Z",
+      "commits5w": 2718,
+      "lines5w": 596593
     },
     {
       "repo": "rhanka/h2a",
