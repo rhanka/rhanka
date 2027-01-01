@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:52:15.999Z",
+  "generatedAt": "2027-01-01T00:36:45.709Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 4793
+      "count": 4860
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 494237,
-      "deletions": 118665,
-      "net": 375572
+      "additions": 499509,
+      "deletions": 119819,
+      "net": 379690
     }
   ],
   "weeklyLinesRaw": [
@@ -901,17 +901,17 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 887229,
-      "deletions": 1131816,
-      "net": -244587
+      "additions": 892706,
+      "deletions": 1133054,
+      "net": -240348
     }
   ],
   "topReposLast5Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-31T22:26:59Z",
-      "commits5w": 13685,
-      "lines5w": 1516452
+      "lastActivityAt": "2026-12-31T23:56:41Z",
+      "commits5w": 13727,
+      "lines5w": 1519048
     },
     {
       "repo": "rhanka/sent-tech-design-system",
@@ -921,9 +921,9 @@
     },
     {
       "repo": "stp-platform/stp-games",
-      "lastActivityAt": "2026-12-31T22:10:20Z",
-      "commits5w": 2685,
-      "lines5w": 591542
+      "lastActivityAt": "2027-01-01T00:34:11Z",
+      "commits5w": 2710,
+      "lines5w": 595372
     },
     {
       "repo": "rhanka/h2a",
@@ -941,9 +941,9 @@
   "topReposLast4Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2026-12-31T22:26:59Z",
-      "commits5w": 13685,
-      "lines5w": 1516452
+      "lastActivityAt": "2026-12-31T23:56:41Z",
+      "commits5w": 13727,
+      "lines5w": 1519048
     },
     {
       "repo": "rhanka/sent-tech-design-system",
@@ -953,9 +953,9 @@
     },
     {
       "repo": "stp-platform/stp-games",
-      "lastActivityAt": "2026-12-31T22:10:20Z",
-      "commits5w": 2685,
-      "lines5w": 591542
+      "lastActivityAt": "2027-01-01T00:34:11Z",
+      "commits5w": 2710,
+      "lines5w": 595372
     },
     {
       "repo": "rhanka/h2a",
