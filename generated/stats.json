@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:13:36.105Z",
+  "generatedAt": "2027-01-01T15:40:00.089Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 5410
+      "count": 5414
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 544727,
-      "deletions": 126422,
-      "net": 418305
+      "additions": 545237,
+      "deletions": 126440,
+      "net": 418797
     }
   ],
   "weeklyLinesRaw": [
@@ -901,16 +901,16 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 943398,
-      "deletions": 1144536,
-      "net": -201138
+      "additions": 943923,
+      "deletions": 1144556,
+      "net": -200633
     }
   ],
   "topReposLast5Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2027-01-01T13:34:31Z",
-      "commits5w": 14386,
+      "lastActivityAt": "2027-01-01T15:34:28Z",
+      "commits5w": 14388,
       "lines5w": 1568786
     },
     {
@@ -941,8 +941,8 @@
   "topReposLast4Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2027-01-01T13:34:31Z",
-      "commits5w": 14386,
+      "lastActivityAt": "2027-01-01T15:34:28Z",
+      "commits5w": 14388,
       "lines5w": 1568786
     },
     {
