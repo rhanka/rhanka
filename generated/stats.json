@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:39:09.894Z",
+  "generatedAt": "2027-01-01T17:11:16.446Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 5434
+      "count": 5605
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 546177,
-      "deletions": 126946,
-      "net": 419231
+      "additions": 554342,
+      "deletions": 129209,
+      "net": 425133
     }
   ],
   "weeklyLinesRaw": [
@@ -901,17 +901,17 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 944885,
-      "deletions": 1145073,
-      "net": -200188
+      "additions": 953990,
+      "deletions": 1147835,
+      "net": -193845
     }
   ],
   "topReposLast5Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2027-01-01T15:34:28Z",
-      "commits5w": 14388,
-      "lines5w": 1568786
+      "lastActivityAt": "2027-01-01T17:10:39Z",
+      "commits5w": 14519,
+      "lines5w": 1577411
     },
     {
       "repo": "rhanka/sent-tech-design-system",
@@ -927,9 +927,9 @@
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2026-12-31T04:08:12Z",
-      "commits5w": 3062,
-      "lines5w": 497377
+      "lastActivityAt": "2027-01-01T16:57:33Z",
+      "commits5w": 3101,
+      "lines5w": 499026
     },
     {
       "repo": "rhanka/engram",
@@ -941,9 +941,9 @@
   "topReposLast4Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2027-01-01T15:34:28Z",
-      "commits5w": 14388,
-      "lines5w": 1568786
+      "lastActivityAt": "2027-01-01T17:10:39Z",
+      "commits5w": 14519,
+      "lines5w": 1577411
     },
     {
       "repo": "rhanka/sent-tech-design-system",
@@ -959,9 +959,9 @@
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2026-12-31T04:08:12Z",
-      "commits5w": 3062,
-      "lines5w": 497377
+      "lastActivityAt": "2027-01-01T16:57:33Z",
+      "commits5w": 3101,
+      "lines5w": 499026
     },
     {
       "repo": "rhanka/engram",
