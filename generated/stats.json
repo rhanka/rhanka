@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:22:54.688Z",
+  "generatedAt": "2027-01-01T06:48:22.281Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -271,11 +271,11 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "count": 9895
+      "count": 10129
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 5074
+      "count": 5168
     }
   ],
   "weeklyLines": [
@@ -581,15 +581,15 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 1409123,
-      "deletions": 309760,
-      "net": 1099363
+      "additions": 1427285,
+      "deletions": 315161,
+      "net": 1112124
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 516406,
-      "deletions": 121491,
-      "net": 394915
+      "additions": 519847,
+      "deletions": 122652,
+      "net": 397195
     }
   ],
   "weeklyLinesRaw": [
@@ -895,23 +895,23 @@
     },
     {
       "weekStart": "2026-12-20T00:00:00.000Z",
-      "additions": 2303472,
-      "deletions": 389412,
-      "net": 1914060
+      "additions": 2322082,
+      "deletions": 395170,
+      "net": 1926912
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 913760,
-      "deletions": 1138818,
-      "net": -225058
+      "additions": 917373,
+      "deletions": 1140095,
+      "net": -222722
     }
   ],
   "topReposLast5Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2027-01-01T03:43:48Z",
-      "commits5w": 13899,
-      "lines5w": 1530671
+      "lastActivityAt": "2027-01-01T06:48:02Z",
+      "commits5w": 14227,
+      "lines5w": 1558836
     },
     {
       "repo": "rhanka/sent-tech-design-system",
@@ -941,9 +941,9 @@
   "topReposLast4Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2027-01-01T03:43:48Z",
-      "commits5w": 13899,
-      "lines5w": 1530671
+      "lastActivityAt": "2027-01-01T06:48:02Z",
+      "commits5w": 14227,
+      "lines5w": 1558836
     },
     {
       "repo": "rhanka/sent-tech-design-system",
