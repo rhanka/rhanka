@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T17:39:22.591Z",
+  "generatedAt": "2027-01-02T18:13:19.417Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 6305
+      "count": 6318
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 605407,
-      "deletions": 139698,
-      "net": 465709
+      "additions": 605603,
+      "deletions": 139771,
+      "net": 465832
     }
   ],
   "weeklyLinesRaw": [
@@ -901,9 +901,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 1044042,
-      "deletions": 1160591,
-      "net": -116549
+      "additions": 1044314,
+      "deletions": 1160711,
+      "net": -116397
     }
   ],
   "topReposLast5Weeks": [
@@ -921,15 +921,15 @@
     },
     {
       "repo": "stp-platform/stp-games",
-      "lastActivityAt": "2027-01-02T17:17:43Z",
-      "commits5w": 3237,
-      "lines5w": 651695
+      "lastActivityAt": "2027-01-02T18:13:18Z",
+      "commits5w": 3246,
+      "lines5w": 651948
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2027-01-02T13:49:36Z",
-      "commits5w": 3125,
-      "lines5w": 499517
+      "lastActivityAt": "2027-01-02T17:52:33Z",
+      "commits5w": 3129,
+      "lines5w": 499533
     },
     {
       "repo": "rhanka/engram",
@@ -953,15 +953,15 @@
     },
     {
       "repo": "stp-platform/stp-games",
-      "lastActivityAt": "2027-01-02T17:17:43Z",
-      "commits5w": 3237,
-      "lines5w": 651695
+      "lastActivityAt": "2027-01-02T18:13:18Z",
+      "commits5w": 3246,
+      "lines5w": 651948
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2027-01-02T13:49:36Z",
-      "commits5w": 3125,
-      "lines5w": 499517
+      "lastActivityAt": "2027-01-02T17:52:33Z",
+      "commits5w": 3129,
+      "lines5w": 499533
     },
     {
       "repo": "rhanka/engram",
