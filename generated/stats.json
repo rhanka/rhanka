@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:14:35.548Z",
+  "generatedAt": "2027-01-02T04:39:35.848Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 5851
+      "count": 5918
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 579805,
-      "deletions": 134787,
-      "net": 445018
+      "additions": 586123,
+      "deletions": 135376,
+      "net": 450747
     }
   ],
   "weeklyLinesRaw": [
@@ -901,9 +901,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 1010101,
-      "deletions": 1154550,
-      "net": -144449
+      "additions": 1016577,
+      "deletions": 1155181,
+      "net": -138604
     }
   ],
   "topReposLast5Weeks": [
@@ -921,21 +921,21 @@
     },
     {
       "repo": "stp-platform/stp-games",
-      "lastActivityAt": "2027-01-02T01:39:35Z",
-      "commits5w": 2919,
-      "lines5w": 628443
+      "lastActivityAt": "2027-01-02T04:40:17Z",
+      "commits5w": 2980,
+      "lines5w": 634986
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2027-01-02T01:45:02Z",
-      "commits5w": 3116,
-      "lines5w": 499145
+      "lastActivityAt": "2027-01-02T04:21:04Z",
+      "commits5w": 3121,
+      "lines5w": 499507
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2027-01-02T03:49:31Z",
-      "commits5w": 430,
-      "lines5w": 351739
+      "lastActivityAt": "2027-01-02T04:24:01Z",
+      "commits5w": 431,
+      "lines5w": 351741
     }
   ],
   "topReposLast4Weeks": [
@@ -953,21 +953,21 @@
     },
     {
       "repo": "stp-platform/stp-games",
-      "lastActivityAt": "2027-01-02T01:39:35Z",
-      "commits5w": 2919,
-      "lines5w": 628443
+      "lastActivityAt": "2027-01-02T04:40:17Z",
+      "commits5w": 2980,
+      "lines5w": 634986
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2027-01-02T01:45:02Z",
-      "commits5w": 3116,
-      "lines5w": 499145
+      "lastActivityAt": "2027-01-02T04:21:04Z",
+      "commits5w": 3121,
+      "lines5w": 499507
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2027-01-02T03:49:31Z",
-      "commits5w": 430,
-      "lines5w": 351739
+      "lastActivityAt": "2027-01-02T04:24:01Z",
+      "commits5w": 431,
+      "lines5w": 351741
     }
   ]
 }
