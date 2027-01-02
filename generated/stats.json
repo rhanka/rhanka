@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T13:39:12.374Z",
+  "generatedAt": "2027-01-02T14:12:25.863Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 6056
+      "count": 6093
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 594623,
-      "deletions": 137098,
-      "net": 457525
+      "additions": 596886,
+      "deletions": 137390,
+      "net": 459496
     }
   ],
   "weeklyLinesRaw": [
@@ -901,17 +901,17 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 1026806,
-      "deletions": 1157317,
-      "net": -130511
+      "additions": 1029323,
+      "deletions": 1157765,
+      "net": -128442
     }
   ],
   "topReposLast5Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2027-01-02T07:41:16Z",
-      "commits5w": 14651,
-      "lines5w": 1584649
+      "lastActivityAt": "2027-01-02T13:51:19Z",
+      "commits5w": 14671,
+      "lines5w": 1585764
     },
     {
       "repo": "rhanka/sent-tech-design-system",
@@ -927,23 +927,23 @@
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2027-01-02T04:21:04Z",
-      "commits5w": 3121,
-      "lines5w": 499507
+      "lastActivityAt": "2027-01-02T13:49:36Z",
+      "commits5w": 3125,
+      "lines5w": 499517
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2027-01-02T04:24:01Z",
-      "commits5w": 431,
-      "lines5w": 351741
+      "lastActivityAt": "2027-01-02T13:48:48Z",
+      "commits5w": 432,
+      "lines5w": 352606
     }
   ],
   "topReposLast4Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2027-01-02T07:41:16Z",
-      "commits5w": 14651,
-      "lines5w": 1584649
+      "lastActivityAt": "2027-01-02T13:51:19Z",
+      "commits5w": 14671,
+      "lines5w": 1585764
     },
     {
       "repo": "rhanka/sent-tech-design-system",
@@ -959,15 +959,15 @@
     },
     {
       "repo": "rhanka/h2a",
-      "lastActivityAt": "2027-01-02T04:21:04Z",
-      "commits5w": 3121,
-      "lines5w": 499507
+      "lastActivityAt": "2027-01-02T13:49:36Z",
+      "commits5w": 3125,
+      "lines5w": 499517
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2027-01-02T04:24:01Z",
-      "commits5w": 431,
-      "lines5w": 351741
+      "lastActivityAt": "2027-01-02T13:48:48Z",
+      "commits5w": 432,
+      "lines5w": 352606
     }
   ]
 }
