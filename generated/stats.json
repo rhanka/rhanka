@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:13:08.594Z",
+  "generatedAt": "2027-01-02T01:40:14.714Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 5769
+      "count": 5803
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 568909,
-      "deletions": 132281,
-      "net": 436628
+      "additions": 572983,
+      "deletions": 133737,
+      "net": 439246
     }
   ],
   "weeklyLinesRaw": [
@@ -901,9 +901,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 993802,
-      "deletions": 1151674,
-      "net": -157872
+      "additions": 999920,
+      "deletions": 1153166,
+      "net": -153246
     }
   ],
   "topReposLast5Weeks": [
@@ -921,9 +921,9 @@
     },
     {
       "repo": "stp-platform/stp-games",
-      "lastActivityAt": "2027-01-02T00:30:19Z",
-      "commits5w": 2886,
-      "lines5w": 624453
+      "lastActivityAt": "2027-01-02T01:39:35Z",
+      "commits5w": 2919,
+      "lines5w": 628443
     },
     {
       "repo": "rhanka/h2a",
@@ -933,9 +933,9 @@
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2027-01-02T00:37:32Z",
-      "commits5w": 426,
-      "lines5w": 347805
+      "lastActivityAt": "2027-01-02T01:31:36Z",
+      "commits5w": 427,
+      "lines5w": 349345
     }
   ],
   "topReposLast4Weeks": [
@@ -953,9 +953,9 @@
     },
     {
       "repo": "stp-platform/stp-games",
-      "lastActivityAt": "2027-01-02T00:30:19Z",
-      "commits5w": 2886,
-      "lines5w": 624453
+      "lastActivityAt": "2027-01-02T01:39:35Z",
+      "commits5w": 2919,
+      "lines5w": 628443
     },
     {
       "repo": "rhanka/h2a",
@@ -965,9 +965,9 @@
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2027-01-02T00:37:32Z",
-      "commits5w": 426,
-      "lines5w": 347805
+      "lastActivityAt": "2027-01-02T01:31:36Z",
+      "commits5w": 427,
+      "lines5w": 349345
     }
   ]
 }
