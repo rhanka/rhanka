@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:11:44.424Z",
+  "generatedAt": "2027-01-02T15:42:51.933Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 6114
+      "count": 6133
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 597396,
-      "deletions": 137683,
-      "net": 459713
+      "additions": 598426,
+      "deletions": 138001,
+      "net": 460425
     }
   ],
   "weeklyLinesRaw": [
@@ -901,17 +901,17 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 1029932,
-      "deletions": 1158173,
-      "net": -128241
+      "additions": 1031499,
+      "deletions": 1158748,
+      "net": -127249
     }
   ],
   "topReposLast5Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2027-01-02T14:28:20Z",
-      "commits5w": 14689,
-      "lines5w": 1586557
+      "lastActivityAt": "2027-01-02T15:24:19Z",
+      "commits5w": 14695,
+      "lines5w": 1586657
     },
     {
       "repo": "rhanka/sent-tech-design-system",
@@ -933,17 +933,17 @@
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2027-01-02T13:48:48Z",
-      "commits5w": 432,
-      "lines5w": 352606
+      "lastActivityAt": "2027-01-02T15:20:35Z",
+      "commits5w": 440,
+      "lines5w": 353616
     }
   ],
   "topReposLast4Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2027-01-02T14:28:20Z",
-      "commits5w": 14689,
-      "lines5w": 1586557
+      "lastActivityAt": "2027-01-02T15:24:19Z",
+      "commits5w": 14695,
+      "lines5w": 1586657
     },
     {
       "repo": "rhanka/sent-tech-design-system",
@@ -965,9 +965,9 @@
     },
     {
       "repo": "rhanka/engram",
-      "lastActivityAt": "2027-01-02T13:48:48Z",
-      "commits5w": 432,
-      "lines5w": 352606
+      "lastActivityAt": "2027-01-02T15:20:35Z",
+      "commits5w": 440,
+      "lines5w": 353616
     }
   ]
 }
