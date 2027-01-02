@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:39:35.848Z",
+  "generatedAt": "2027-01-02T05:12:54.639Z",
   "window": {
     "start": "2026-01-04T00:00:00.000Z",
     "end": "2027-01-02T23:59:59.999Z",
@@ -275,7 +275,7 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "count": 5918
+      "count": 5938
     }
   ],
   "weeklyLines": [
@@ -587,9 +587,9 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 586123,
-      "deletions": 135376,
-      "net": 450747
+      "additions": 586812,
+      "deletions": 135432,
+      "net": 451380
     }
   ],
   "weeklyLinesRaw": [
@@ -901,17 +901,17 @@
     },
     {
       "weekStart": "2026-12-27T00:00:00.000Z",
-      "additions": 1016577,
-      "deletions": 1155181,
-      "net": -138604
+      "additions": 1017406,
+      "deletions": 1155333,
+      "net": -137927
     }
   ],
   "topReposLast5Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2027-01-02T02:36:10Z",
-      "commits5w": 14606,
-      "lines5w": 1582631
+      "lastActivityAt": "2027-01-02T05:02:07Z",
+      "commits5w": 14626,
+      "lines5w": 1583376
     },
     {
       "repo": "rhanka/sent-tech-design-system",
@@ -941,9 +941,9 @@
   "topReposLast4Weeks": [
     {
       "repo": "rhanka/sentropic",
-      "lastActivityAt": "2027-01-02T02:36:10Z",
-      "commits5w": 14606,
-      "lines5w": 1582631
+      "lastActivityAt": "2027-01-02T05:02:07Z",
+      "commits5w": 14626,
+      "lines5w": 1583376
     },
     {
       "repo": "rhanka/sent-tech-design-system",
